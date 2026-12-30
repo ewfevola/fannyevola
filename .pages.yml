@@ -1,0 +1,41 @@
+# Configurazione di Pages CMS (area riservata)
+media:
+  input: img
+  output: img
+content:
+  - name: progetti
+    label: Lavori
+    type: file
+    path: content/progetti.json
+    format: json
+    fields:
+      - name: progetti
+        label: Lavori
+        type: object
+        list: true
+        fields:
+          - { name: nome, label: "Nome", type: string }
+          - { name: settore, label: "Settore e luogo", type: string }
+          - { name: descrizione, label: "Descrizione", type: text }
+          - { name: link, label: "Link al sito, completo di https://", type: string }
+          - { name: colore, label: "Colore di sfondo, per esempio #c9b6ff", type: string }
+          - { name: schermata, label: "Schermata da computer", type: image }
+          - { name: schermata_telefono, label: "Schermata da telefono", type: image }
+  - name: contatti
+    label: Contatti
+    type: file
+    path: content/contatti.json
+    format: json
+    fields:
+      - { name: whatsapp, label: "Numero WhatsApp con prefisso, solo cifre", type: string }
+      - { name: email, label: "Email (facoltativa, compare in fondo)", type: string }
+      - { name: area_riservata, label: "Indirizzo area riservata", type: string }
+  - name: testi
+    label: Testi
+    type: file
+    path: content/testi.json
+    format: json
+    fields:
+      - { name: apertura, label: "Frase di apertura", type: text }
+      - { name: titolo_servizi, label: "Titolo dei servizi", type: string }
+      - { name: chi_sono, label: "Chi sono", type: text }

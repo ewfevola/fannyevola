@@ -4,177 +4,188 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fanny Evola, siti web e gestionali su misura</title>
+<meta name="claude:search" content="Home page di una sviluppatrice web freelance siciliana. Il visitatore completa una frase gigante su uno sfondo fluido animato (che cosa serve, per chi, stile, materiali, tempi) e la invia su WhatsApp. Sotto: servizi in grande, due siti realizzati con schermate vere, presentazione. Grafica tipografica e colori accesi.">
+<meta name="description" content="Siti vetrina, interattivi, e-commerce e gestionali su misura. Completa la frase e scrivimi su WhatsApp.">
 <meta property="og:title" content="Fanny Evola, siti web e gestionali su misura">
-<meta property="og:description" content="Rispondi a cinque domande e raccontami il sito che hai in mente.">
+<meta property="og:description" content="Completa la frase e raccontami il sito che hai in mente.">
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="description" content="Siti vetrina, interattivi, e-commerce e gestionali su misura. Rispondi a cinque domande e scrivimi su WhatsApp.">
-<link rel="stylesheet" href="fonts/fonts.css">
-</head>
-<body>
+<link rel="preload" href="fonts/funnel-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#121414);--ink:light-dark(#16211c,#f1f3ef);--soft:light-dark(#515c56,#b9c1bb);
---c:#12524a;--ci:#f2fbf7;--s:#ffcf70;--k:#12524a;--p:#f1f7ee;--x:light-dark(#12524a,#8fd8c4)}
+@font-face{font-family:Display;font-weight:300 800;font-display:swap;src:url(fonts/funnel-display-latin-wght-normal.woff2) format("woff2")}
+@font-face{font-family:Testo;font-weight:300 800;font-display:swap;src:url(fonts/funnel-sans-latin-wght-normal.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#131014);--fg:light-dark(#1c1218,#f6f0f2);--soft:light-dark(#62545c,#bcb0b6);--line:light-dark(#1c121826,#f6f0f230);
+--ink:#24101a;--pa:#fff0dc;--a:#ff8a5c;--b:#ffd3b0;--c:#f7a8c4;--d:#fff0dc;--g:max(5vw,18px)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 Jost,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}p{margin:0}a{color:inherit}
-em{font:400 1.42em/.7 "Pinyon Script",cursive;color:var(--s);padding-right:.08em}
-.band{padding-inline:max(5vw,18px)}.w{max-width:1240px;margin:0 auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:99px;border:1.5px solid currentColor;background:none;color:inherit;font:600 17px Jost,sans-serif;text-decoration:none;cursor:pointer}
-.btn.on{background:var(--s);color:var(--c);border-color:var(--s)}.btn:disabled{opacity:.45;cursor:default}
-:focus-visible{outline:3px solid var(--s);outline-offset:3px}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 18px/1.5 Testo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:Display,system-ui,sans-serif;font-weight:600;letter-spacing:-.035em;line-height:1}
+a{color:inherit}button,input{font:inherit;color:inherit;letter-spacing:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:6px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 
-header{position:sticky;top:0;z-index:9;background:var(--c);color:var(--ci);transition:background .6s}
-header .w{display:flex;align-items:center;min-height:68px;max-width:none}
-.logo{font:400 36px/1 "Pinyon Script",cursive;text-decoration:none;margin-right:auto;white-space:nowrap}
-nav{display:flex;align-items:center}nav a{padding:12px;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline;text-underline-offset:5px}
-nav .btn{min-height:44px;padding:0 20px;margin-left:10px}
-@media(max-width:640px){nav a:not(.btn){display:none}}
-
-.hero{background:var(--c);color:var(--ci);transition:background .6s;position:relative;overflow:clip;display:grid;align-items:center;min-height:min(calc(100svh - 68px),880px);padding-block:clamp(28px,4vw,56px)}
-.rings{position:absolute;right:-6%;bottom:0;width:74%;height:112%;color:var(--s);opacity:.28;pointer-events:none}
-.hero .w{position:relative;width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,76px);align-items:center}
-.hero h1{font-size:clamp(42px,5.4vw,72px)}
-.lead{font-size:20px;margin:24px 0 32px;max-width:30em}
-#quiz{min-height:470px;display:flex;flex-direction:column;justify-content:center}
-.step{animation:in .45s both}@keyframes in{from{opacity:0;transform:translateY(14px)}}
-.prog{display:flex;gap:6px;margin-bottom:22px}.prog i{height:4px;flex:1;border-radius:4px;background:color-mix(in srgb,var(--ci) 28%,transparent)}.prog i.y{background:var(--s)}
-.step h2{font-size:clamp(32px,3.7vw,48px);margin-bottom:24px;outline:0}
-.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.opts button{text-align:left;min-height:68px;padding:12px 18px;border-radius:16px;border:1.5px solid color-mix(in srgb,var(--ci) 50%,transparent);background:none;color:inherit;font:400 16px/1.3 Jost,sans-serif;cursor:pointer}
-.opts b{display:block;font-weight:600;font-size:18px}
-.opts button:hover{border-color:var(--s)}.opts button[aria-pressed=true]{background:var(--ci);color:var(--c);border-color:var(--ci)}
-.nav{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-.fld{display:block;font-weight:600;margin-bottom:22px}
-.fld input{display:block;width:100%;font:400 clamp(23px,2.3vw,30px)/1.2 Marcellus,serif;background:none;border:0;border-bottom:2px solid var(--s);border-radius:0;color:inherit;padding:8px 0;min-height:54px}
-.fld input::placeholder{color:inherit;opacity:.55}.fld input:focus-visible{outline:0;border-bottom-width:4px}
-.sum{margin:0 0 22px;display:grid;gap:0}.sum div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;border-top:1px solid color-mix(in srgb,var(--ci) 30%,transparent);padding:9px 0}.sum dt{opacity:.85}.sum dd{margin:0;font-weight:600;overflow-wrap:anywhere}
-.note{font-size:15px;margin-top:16px;opacity:.9}
-.stk{position:relative;aspect-ratio:600/456;border-radius:18px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
-.ly{position:absolute;inset:0;border-radius:18px;overflow:hidden}.ly svg{width:100%;height:100%;display:block}
-.sk{background:#fbfaf6 radial-gradient(#c9ced6 1px,transparent 1.3px) 0 0/18px 18px}
-.sk svg *{fill:none!important;stroke:#34455c;stroke-width:1.5;opacity:1}.sk svg text{fill:#34455c!important;stroke:none}
-.pp{background:var(--p);clip-path:inset(0 calc(100% - var(--w)*1%) 0 0);transition:clip-path 1.1s cubic-bezier(.6,.05,.25,1),background .6s}
-.a{fill:var(--k)}.b{fill:var(--s2)}.t{fill:#1d1a19}.g{fill:rgba(20,20,20,.14)}.wh{fill:#fff}.sn{font:400 34px "Pinyon Script",cursive}.st{font:400 33px Marcellus,serif}.pp *{transition:fill .5s}
-.ln{position:absolute;top:-14px;bottom:-14px;left:calc(var(--w)*1%);width:3px;margin-left:-1.5px;border-radius:3px;background:var(--s);transition:left 1.1s cubic-bezier(.6,.05,.25,1)}
-.cap{font-size:15px;text-align:center;margin-top:26px}
-@media(max-width:900px){.hero{min-height:0}.hero .w{grid-template-columns:minmax(0,1fr)}#quiz{min-height:0}.rings{width:130%;right:-15%;height:55%}.pic{max-width:560px;width:100%;margin:0 auto}}
-@media(max-width:420px){.opts button{padding:11px 13px}.opts b{font-size:17px}.nav .btn{flex:1 1 auto}}
+.hero{position:relative;color:var(--ink);min-height:100svh;display:flex;flex-direction:column;padding:0 var(--g);background:linear-gradient(120deg,var(--a),var(--b) 45%,var(--c) 75%,var(--d));transition:color .6s;overflow:clip}
+#fx{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero>*:not(#fx){position:relative}
+header{display:flex;align-items:center;gap:clamp(14px,2.6vw,36px);padding:22px 0;font-weight:500}
+header b{font:700 22px/1 Display,sans-serif;letter-spacing:-.03em;margin-right:auto}header b a{text-decoration:none}
+header nav{display:contents}header nav a{text-decoration:none;padding:10px 0}header nav a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+@media(max-width:600px){header nav a:not(.wa){display:none}}
+.big{flex:1;display:flex;flex-direction:column;justify-content:center;padding:clamp(20px,4vh,56px) 0 clamp(24px,4vh,44px);gap:clamp(26px,4.6vh,52px)}
+.kick{font-size:clamp(17px,1.5vw,21px);max-width:34em}
+.say{font-size:var(--fs,clamp(46px,8.2vw,132px));line-height:1.03;letter-spacing:-.045em;max-width:15em;text-wrap:pretty;outline:0}
+.say .f{box-decoration-break:clone;-webkit-box-decoration-break:clone;background:linear-gradient(currentColor,currentColor) 0 96%/100% .055em no-repeat;padding:0;cursor:pointer;text-align:left;font-weight:600;font-family:inherit;line-height:inherit}
+.say .f:hover{background-size:100% .12em}
+.say .new{animation:up .6s cubic-bezier(.2,.8,.2,1) both}@keyframes up{from{opacity:0;filter:blur(14px)}}
+.gap{display:inline-block;width:2.1em;height:.72em;vertical-align:-.04em;border-radius:.14em;background:currentColor;animation:bl 1.5s ease-in-out infinite}@keyframes bl{50%{opacity:.28}}
+.say input{border:0;background:linear-gradient(currentColor,currentColor) 0 100%/100% .055em no-repeat;padding-block:0;padding-left:0;font-family:inherit;font-weight:600;line-height:1.1;padding-right:0;transition:none;max-width:100%;letter-spacing:inherit;border-radius:0;outline:0}
+.fi{position:relative;display:inline-block;max-width:100%;vertical-align:baseline}.fi i{position:absolute;left:0;top:0;visibility:hidden;white-space:pre;font-style:normal;font-weight:600}
+.say input::placeholder{color:inherit;opacity:.42}
+.pick{display:grid;gap:18px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opts button,.act{display:inline-flex;align-items:center;gap:12px;min-height:60px;padding:0 26px;border-radius:99px;border:2px solid var(--ink);background:none;font:500 clamp(18px,1.55vw,23px)/1.1 Display,sans-serif;letter-spacing:-.02em;cursor:pointer;text-decoration:none;transition:background .2s,color .2s,transform .2s}
+.opts button:hover,.opts button[aria-pressed=true],.act.on{background:var(--ink);color:var(--pa)}
+.opts button:active,.act:active{transform:scale(.97)}
+.act.on{min-height:72px;padding:0 36px;font-weight:600;font-size:clamp(20px,1.8vw,26px)}.act.on:hover{transform:translateY(-3px)}
+.row{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+.lnk{border:0;background:none;min-height:48px;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:5px;font-weight:500}
+.dots{display:flex;gap:7px;align-items:center;font-weight:500}.dots i{width:26px;height:6px;border-radius:6px;background:currentColor;opacity:.22;transition:opacity .4s}.dots i.y{opacity:1}
+@media(max-width:600px){.opts{gap:8px}.opts button{min-height:52px;padding:0 19px}.act.on{width:100%;justify-content:center}}
 </style>
-<header class="band"><div class="w"><a class="logo" href="#inizio">Fanny Evola</a><nav aria-label="Menu"><a href="#lavori">Lavori</a><a href="#chi">Chi sono</a><a class="btn on" id="wh" href="https://wa.me/393755599279" target="_blank" rel="noopener">WhatsApp</a></nav></div></header>
-<main>
-<section class="hero band" id="inizio">
-<svg class="rings" viewBox="0 0 800 800" preserveAspectRatio="xMidYMax meet" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M340 800V460a60 60 0 0 1 120 0v340M290 800V460a110 110 0 0 1 220 0v340M240 800V460a160 160 0 0 1 320 0v340M190 800V460a210 210 0 0 1 420 0v340M140 800V460a260 260 0 0 1 520 0v340M90 800V460a310 310 0 0 1 620 0v340M40 800V460a360 360 0 0 1 720 0v340"/></svg>
-<div class="w">
-<div id="quiz"><div>
-<h1 data-k="titolo">Raccontami il sito che hai in <em>mente</em></h1>
-<p class="lead" data-k="testo">Rispondi a cinque domande veloci. Alla fine si apre WhatsApp con il messaggio già pronto: me lo mandi e ne parliamo insieme.</p>
-<button class="btn on" id="go" type="button">Iniziamo</button></div></div>
-<div class="pic"><div class="stk" id="stk" style="--w:58" role="img" aria-label="Schizzo di un sito che prende colore man mano che rispondi"><div class="ly sk" id="sk"></div><div class="ly pp" id="pp"></div><div class="ln"></div></div><p class="cap" id="cap">Ogni sito parte da uno schizzo. Il tuo lo disegniamo insieme.</p></div>
-</div></section>
+</head>
+<body>
+<section class="hero" id="inizio">
+<canvas id="fx" aria-hidden="true"></canvas>
+<header><b><a href="#inizio">Fanny Evola</a></b><nav aria-label="Menu"><a href="#servizi">Servizi</a><a href="#lavori">Lavori</a><a href="#chi">Chi sono</a><a class="wa" id="wh" href="https://wa.me/393755599279" target="_blank" rel="noopener">WhatsApp</a></nav></header>
+<div class="big">
+<p class="kick" id="kick" data-k="apertura">Siti web e gestionali su misura. Completa la frase: alla fine me la mandi su WhatsApp.</p>
+<h1 class="say" id="say" tabindex="-1">Mi serve <span class="gap"></span></h1>
+<div class="pick" id="pick"></div>
+</div>
+</section>
 
 <style>
-.works{padding-top:clamp(56px,8vw,104px)}.works h2,.about h2{font-size:clamp(34px,4.6vw,56px)}.works h2 em,.about em{color:var(--x)}
-.works h2{margin-bottom:clamp(28px,4vw,48px)}
-.pan{position:sticky;top:68px;height:calc(100svh - 68px);min-height:540px;max-height:860px;border-radius:36px 36px 0 0;overflow:clip;box-shadow:0 -14px 40px rgba(0,0,0,.18)}
-.pan .w{height:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(24px,6vw,96px);align-items:center}
-.pan h3{font-size:clamp(42px,6.4vw,88px);line-height:1;margin:6px 0 20px}.pan .de{font-size:20px;max-width:30em;margin-bottom:28px}.pan .se{font-weight:600}
-.pan :focus-visible{outline-color:currentColor}
-.arch{align-self:end;height:88%;border-radius:50vw 50vw 0 0;overflow:hidden}.arch svg{width:100%;height:100%;display:block}
-@media(max-height:607px){.pan{position:relative;top:0;height:auto;padding-top:40px}}
-@media(max-width:760px){.pan .w{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:22px;padding-top:32px}.arch{height:100%;width:min(74%,300px);justify-self:center}.pan .de{font-size:17px;margin-bottom:18px}}
-.about{position:relative;background:var(--bg);padding-block:clamp(56px,8vw,104px)}
-.about .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px clamp(32px,6vw,88px)}
-.about .tx{display:grid;gap:18px;font-size:20px;max-width:36em;justify-items:start}
-.about .btn{background:var(--c);color:var(--ci);border-color:var(--c);margin-top:8px}
-@media(max-width:760px){.about .w{grid-template-columns:minmax(0,1fr)}}
-footer{padding-block:24px;font-size:15px;color:var(--soft)}footer .w{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+.serv{padding:clamp(64px,10vw,150px) 0 clamp(40px,6vw,90px)}
+.serv h2,.wk h2{font-size:clamp(20px,1.7vw,25px);letter-spacing:-.02em;font-weight:500;padding:0 var(--g);margin-bottom:clamp(20px,3vw,40px)}
+.srow{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) auto;align-items:center;gap:8px 32px;width:100%;padding:clamp(18px,2.1vw,32px) var(--g);border:0;border-top:1.5px solid var(--line);background:none;text-align:left;cursor:pointer;position:relative;isolation:isolate}
+.srow:last-child{border-bottom:1.5px solid var(--line)}
+.srow::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,var(--a),var(--b) 50%,var(--c));transform:scaleY(0);transform-origin:bottom;transition:transform .35s cubic-bezier(.3,.8,.3,1)}
+.srow:hover::before,.srow:focus-visible::before{transform:none}.srow:hover,.srow:focus-visible{color:var(--ink)}
+.srow strong{font:600 clamp(34px,5.6vw,88px)/1 Display,sans-serif;letter-spacing:-.045em}
+.srow svg{width:clamp(28px,3.4vw,52px);height:auto;transition:transform .35s}.srow:hover svg{transform:translate(8px,-8px)}
+@media(max-width:700px){.srow{grid-template-columns:minmax(0,1fr) auto}.srow span{grid-row:2;grid-column:1/-1}}
 </style>
-<section class="works band" id="lavori"><div class="w"><h2 data-k="titolo_lavori">Due siti da <em>aprire</em> adesso</h2></div></section>
-<div id="jobs"></div>
-<section class="about band" id="chi"><div class="w"><h2 data-k="titolo_chi">Prima ascolto, poi <em>progetto</em></h2>
-<div class="tx"><p data-k="chi_1">Sono Fanny Evola, vivo in Sicilia e studio ingegneria informatica. Ogni giorno mi occupo di portare le aziende al digitale.</p>
-<p data-k="chi_2">Creo siti vetrina, siti interattivi, negozi online, gestionali e web app. Ogni progetto parte da come lavori tu e da che cosa cercano i tuoi clienti.</p>
-<button class="btn" type="button" id="go2">Rispondi alle domande</button></div></div></section>
-</main>
-<footer class="band"><div class="w"><span>© <span id="yr">2026</span> Fanny Evola</span><span id="fc"></span><a id="area" href="https://app.pagescms.org" rel="nofollow">Area riservata</a></div></footer>
+<section class="serv" id="servizi"><h2 data-k="titolo_servizi">Scegli da dove partire</h2><div id="srv"></div></section>
+
+<style>
+.pj{padding:clamp(48px,7vw,110px) var(--g);overflow:clip}
+.pj .h{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px clamp(24px,5vw,80px);align-items:end;margin-bottom:clamp(28px,4vw,60px)}
+.pj h3{font-size:clamp(52px,10.4vw,170px);letter-spacing:-.055em;line-height:.9;overflow-wrap:break-word}
+.pj .d{display:grid;gap:18px;justify-items:start;font-size:clamp(18px,1.5vw,22px)}.pj .se{font-weight:600}
+.pj .go{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 28px;border-radius:99px;background:var(--pi);color:var(--pc);text-decoration:none;font:600 20px Display,sans-serif;letter-spacing:-.02em;transition:transform .2s}.pj .go:hover{transform:translateY(-3px)}
+.dev{position:relative;padding-right:clamp(0px,9vw,150px)}
+.br{border-radius:clamp(10px,1.2vw,18px);overflow:hidden;background:#fff;box-shadow:0 40px 90px -20px rgba(0,0,0,.5);display:block}
+.br .t{display:flex;align-items:center;gap:7px;height:clamp(26px,2.8vw,40px);padding:0 16px;background:#ebe8ea}.br .t i{width:10px;height:10px;border-radius:50%;background:#bdb6ba}
+.vw{container-type:size;aspect-ratio:16/9.6;overflow:hidden}.vw img{width:100%;height:auto;display:block}
+.ph{position:absolute;right:0;bottom:-3%;width:clamp(104px,19vw,290px);border-radius:clamp(16px,2.6vw,40px);border:clamp(4px,.55vw,9px) solid #131014;background:#131014;overflow:hidden;box-shadow:0 30px 70px -10px rgba(0,0,0,.6)}.ph img{width:100%;display:block}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.vw{view-timeline:--v}.vw img{animation:pan linear both;animation-timeline:--v;animation-range:contain 0% cover 92%}.ph{animation:ph linear both;animation-timeline:view();animation-range:cover 0% cover 60%}}}
+@keyframes pan{to{transform:translateY(calc(-100% + 100cqh))}}@keyframes ph{from{translate:0 90px}}
+@media(max-width:700px){.pj .h{grid-template-columns:minmax(0,1fr)}.dev{padding-right:12vw}.vw{aspect-ratio:4/4.2}.vw img{width:150%;max-width:none}.ph{width:34vw}}
+.me{padding:clamp(72px,11vw,170px) var(--g);display:grid;gap:36px;justify-items:start}
+.me p{font:500 clamp(28px,4.3vw,66px)/1.12 Display,sans-serif;letter-spacing:-.035em;max-width:22em;text-wrap:pretty}
+.me .act{border-color:currentColor}.me .act:hover{background:var(--fg);color:var(--bg)}
+footer{background:linear-gradient(120deg,var(--a),var(--b) 45%,var(--c) 75%,var(--d));color:var(--ink);padding:clamp(28px,4vw,56px) var(--g) 26px;overflow:clip}
+footer .n{font:700 clamp(58px,17.4vw,330px)/.86 Display,sans-serif;letter-spacing:-.065em;white-space:nowrap;margin-left:-.05em}
+footer .l{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;margin-top:clamp(28px,4vw,56px);font-size:16px}
+</style>
+<section class="wk" id="lavori"><div id="jobs"></div></section>
+<section class="me" id="chi"><p data-k="chi_sono">Vivo in Sicilia, studio ingegneria informatica e ogni giorno porto le aziende al digitale. Prima di disegnare una pagina voglio capire come lavori e che cosa cercano i tuoi clienti.</p><button class="act" type="button" id="again">Completa la frase</button></section>
+<footer><div class="n" aria-hidden="true">Fanny Evola</div><div class="l"><span>© <span id="yr">2026</span> Fanny Evola</span><span id="fc"></span><a id="area" href="https://app.pagescms.org" rel="nofollow">Area riservata</a></div></footer>
 
 <script>
 {
-const $=i=>document.getElementById(i),h=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const $=i=>document.getElementById(i),h=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let wa='393755599279';
-/* ---------- domande ---------- */
-const Q=[
-{k:'tipo',l:'Tipo di sito',q:'Che cosa ti serve?',o:[['Sito vetrina','Per farti conoscere e trovare'],['Sito interattivo','Con quiz, giochi o strumenti'],['E-commerce','Per vendere online'],['Prenotazioni online','Per appuntamenti e tavoli'],['Gestionale o web app','Per organizzare il lavoro'],['Non lo so ancora','Lo capiamo insieme']]},
-{k:'att',l:'Attività',q:'Parlami della tua attività',f:[['nome','Come si chiama?','La tua attività',28],['settore','Di che cosa si occupa?','Per esempio: ristorante, studio, negozio',60]]},
-{k:'ha',l:'Ho già',q:'Che cosa hai già pronto?',m:1,o:[['Logo'],['Foto'],['Testi'],['Dominio'],['Un sito da rifare'],['Parto da zero']]},
-{k:'stile',l:'Stile',q:'Quale stile ti somiglia?',o:[['Naturale','Verdi e toni caldi'],['Elegante','Vino e rosa antico'],['Vivace','Giallo e contrasto'],['Essenziale','Blu notte e tanto spazio']]},
-{k:'quando',l:'Tempi',q:'Quando ti piacerebbe averlo?',o:[['Appena possibile'],['Entro uno o due mesi'],['Più avanti'],['Mi sto informando']]}];
-/* sfondo, testo, accento pagina, colore sito, secondo colore, carta */
-const S={Naturale:['#12524a','#f2fbf7','#ffcf70','#12524a','#e0a02c','#f1f7ee'],Elegante:['#5b0f2a','#fff3ee','#ffb59a','#8c1a3f','#e58d78','#fff1ea'],Vivace:['#ffd91a','#1b1709','#1b1709','#1b1709','#f2b705','#fff9dc'],Essenziale:['#17233f','#f3f6ff','#a9c4ff','#17233f','#7fa3ef','#ffffff']};
-const A={ha:[]};let i=-1;
-/* ---------- disegni: lo stesso SVG e' schizzo e sito finito ---------- */
-const R=(x,y,w,hh,c,r=8)=>`<rect x="${x}" y="${y}" width="${w}" height="${hh}" rx="${r}" class="${c}"/>`;
-const left=(t,b=1)=>`<text x="34" y="178" class="st t">${t}</text>${R(34,204,190,9,'g',4)}${R(34,224,150,9,'g',4)}${b?R(34,262,124,38,'a',19):''}`;
-const hills='<path class="b" d="M330 432V222a118 118 0 0 1 236 0v210z"/><circle class="wh" cx="492" cy="198" r="28"/><path class="a" d="M330 340q60-90 118-40 50-50 118 22v110H330z"/>';
-const D={
-'Sito vetrina':()=>left('Benvenuti')+hills,
-'Sito interattivo':()=>left('Prova tu',0)+R(34,258,84,38,'a',19)+R(128,258,84,38,'g',19)+R(34,306,84,38,'g',19)+R(128,306,84,38,'g',19)+'<circle class="b" cx="448" cy="272" r="118"/><circle class="wh" cx="448" cy="272" r="84"/><path class="a" d="M448 272V188a84 84 0 0 1 73 126z"/><circle class="t" cx="448" cy="272" r="13"/>',
-'E-commerce':()=>`<text x="34" y="160" class="st t">Il negozio</text><path class="a" d="M520 128h40l-5 32h-30z"/>`+[34,218,402].map((x,n)=>R(x,192,164,168,n===1?'b':'g',14)+R(x,374,104,9,'t',4)+R(x,394,60,22,'a',11)).join('')+'<path class="a" d="M104 340v-62q0-10 6-16v-36h14v36q6 6 6 16v62z"/><path class="wh" d="M270 340q-20-52 10-74v-24h40v24q30 22 10 74z"/><path class="b" d="M456 248h56l18 42h-92z"/><path class="t" d="M481 290h6v50h-6z"/>',
-'Prenotazioni online':()=>left('Prenota')+R(292,130,276,298,'wh',16)+R(292,130,276,46,'a',16)+[0,1,2,3].flatMap(r=>[0,1,2,3,4].map(c=>R(310+c*49,194+r*44,40,34,r===1&&c===3?'b':'g',9))).join('')+R(310,380,112,32,'a',16)+R(434,380,112,32,'g',16),
-'Gestionale o web app':()=>'<path class="a" d="M0 36h132v420H0z"/>'+[150,182,214,246].map(y=>R(24,y,80,10,'b',5)).join('')+`<text x="160" y="118" class="st t">Il tuo lavoro</text>`+[160,298,436].map((x,n)=>R(x,142,126,62,n?'g':'b',12)).join('')+[60,96,74,130,112,150].map((v,n)=>R(166+n*66,428-v,42,v,n===5?'b':'a',6)).join(''),
-'Non lo so ancora':()=>left('Lo capiamo')+hills};
-const draw=()=>{const nm=(A.nome||'La tua attività'),own=A.tipo==='Gestionale o web app';
- const u=`${R(0,0,600,36,'g',0)}<circle class="g" cx="22" cy="18" r="5"/><circle class="g" cx="40" cy="18" r="5"/><circle class="g" cx="58" cy="18" r="5"/>${own?'':`<text x="34" y="96" class="sn a" style="font-size:${Math.min(38,560/Math.max(nm.length,12))}px">${h(nm)}</text>`}${(D[A.tipo]||D['Sito vetrina'])()}`;
- const v=`<svg viewBox="0 0 600 456" aria-hidden="true">${u}</svg>`;$('sk').innerHTML=v;$('pp').innerHTML=v;
- const c=S[A.stile]||S.Naturale;['--c','--ci','--s','--k','--s2','--p'].forEach((n,j)=>document.documentElement.style.setProperty(n,c[j]))};
-/* ---------- messaggio ---------- */
-const rows=()=>[['Tipo di sito',A.tipo],['Attività',[A.nome,A.settore].filter(Boolean).join(', ')],['Ho già',A.ha.join(', ')],['Stile',A.stile],['Tempi',A.quando]].filter(r=>r[1]);
-const msg=()=>'Ciao Fanny! Ti scrivo dal tuo sito.\n\n'+rows().map(r=>`${r[0]}: ${r[1]}`).join('\n')+'\n\nPossiamo parlarne?';
+/* ---------- colori: quattro toni dello sfondo, testo, testo sui pulsanti ---------- */
+const PAL={base:['#ff8a5c','#ffd3b0','#f7a8c4','#fff0dc','#24101a','#fff0dc'],naturale:['#9cc08a','#e6eec9','#8fc7b5','#f7f0d8','#12261a','#f7f0d8'],elegante:['#5a1531','#2a0a1c','#7a2745','#3a0f2b','#ffeee4','#2a0a1c'],vivace:['#ffe100','#ffb02e','#fff3a0','#ff9a8a','#1a1400','#fff3a0'],essenziale:['#e9eef2','#cbd8e3','#ffffff','#b4c7d8','#10202e','#ffffff']};
+const rgb=x=>[1,3,5].map(i=>parseInt(x.slice(i,i+2),16)/255);
+let goal=PAL.base.slice(0,4).flatMap(rgb),now=[...goal];
+const paint=n=>{const p=PAL[n]||PAL.base;['--a','--b','--c','--d','--ink','--pa'].forEach((k,i)=>document.documentElement.style.setProperty(k,p[i]));goal=p.slice(0,4).flatMap(rgb)};
+/* ---------- sfondo fluido (WebGL, senza librerie; se manca resta la sfumatura CSS) ---------- */
+(()=>{const cv=$('fx'),gl=cv.getContext('webgl',{antialias:false,alpha:false,powerPreference:'low-power'});if(!gl){cv.remove();return}
+ const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o},pr=gl.createProgram();
+ gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}'));
+ gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,`precision highp float;uniform vec2 r,m;uniform float t;uniform vec3 k[4];
+ void main(){vec2 u=gl_FragCoord.xy/r,p=(u-.5)*vec2(r.x/r.y,1.)*1.55;p+=(m-.5)*.35;
+ for(float i=1.;i<5.;i++){p.x+=.52/i*sin(i*1.55*p.y+t*.21+i*.7);p.y+=.46/i*cos(i*1.35*p.x-t*.17+i*1.3);}
+ float a=.5+.5*sin(p.x*1.5+p.y*.7),b=.5+.5*sin(p.y*1.9-p.x*.6+1.7),c=smoothstep(.12,.88,.5+.5*cos(p.x*1.1+p.y*1.5));
+ vec3 o=mix(mix(k[0],k[1],a),mix(k[2],k[3],b),c);float f=sin(p.x*3.4+p.y*2.6);o+=(.055*f*abs(f));
+ o+=(fract(sin(dot(gl_FragCoord.xy,vec2(12.9898,78.233)))*43758.5453)-.5)*.035;gl_FragColor=vec4(o,1.);}`));
+ gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){cv.remove();return}gl.useProgram(pr);
+ gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.bindAttribLocation(pr,0,'p');gl.vertexAttribPointer(gl.getAttribLocation(pr,'p'),2,gl.FLOAT,false,0,0);
+ const U=n=>gl.getUniformLocation(pr,n),ur=U('r'),um=U('m'),ut=U('t'),uk=U('k');let mx=.5,my=.5,gx=.5,gy=.5,on=true,id=0;
+ const size=()=>{const s=Math.min(devicePixelRatio||1,1.5)*.75;cv.width=Math.max(2,cv.clientWidth*s);cv.height=Math.max(2,cv.clientHeight*s);gl.viewport(0,0,cv.width,cv.height)};
+ const draw=ms=>{id=0;for(let i=0;i<12;i++)now[i]+=(goal[i]-now[i])*(calm?1:.045);mx+=(gx-mx)*.04;my+=(gy-my)*.04;gl.uniform2f(ur,cv.width,cv.height);gl.uniform2f(um,mx,my);gl.uniform1f(ut,calm?8:ms/1000+8);gl.uniform3fv(uk,now);gl.drawArrays(gl.TRIANGLES,0,3);if(on&&!calm)id=requestAnimationFrame(draw)};
+ const go=()=>{if(!id)id=requestAnimationFrame(draw)};
+ const ro=new ResizeObserver(()=>{size();go()});ro.observe(cv);
+ const io=new IntersectionObserver(([e])=>{on=e.isIntersecting;if(on)go()});io.observe(cv);
+ $('inizio').addEventListener('pointermove',e=>{gx=e.clientX/innerWidth;gy=1-e.clientY/innerHeight});
+ window.addEventListener('colori',go)})();
+/* ---------- la frase ---------- */
+const TIPI=[['Un sito vetrina','Siti vetrina','Per farti conoscere, trovare e contattare.'],['Un sito interattivo','Siti interattivi','Con quiz, giochi o strumenti che fanno restare.'],['Un e-commerce','E-commerce','Per vendere online, dal catalogo al pagamento.'],['Un sito con prenotazioni','Prenotazioni','Appuntamenti e tavoli, senza telefonate.'],['Un gestionale','Gestionali','Clienti, costi e documenti in un posto solo.']];
+const Q=[{k:'tipo',o:[...TIPI.map(t=>t[0]),'Un consiglio']},{k:'att'},{k:'stile',o:['Naturale','Elegante','Vivace','Essenziale']},{k:'ha',m:1,o:['Logo','Foto','Testi','Dominio','Un vecchio sito','Niente, parto da zero']},{k:'quando',o:['Il prima possibile','Entro due mesi','Con calma','Per ora mi informo']}];
+const A={ha:null},low=s=>s[0].toLowerCase()+s.slice(1),ZERO='Niente, parto da zero',INFO='Per ora mi informo';let i=0,used=false;
+const lista=l=>l.map(low).join(', ').replace(/, ([^,]*)$/,' e $1');
+/* ogni pezzo: [testo prima, risposta, testo dopo] */
+const pezzi=()=>[['Mi serve ',A.tipo&&low(A.tipo),''],[' per ',A.att,'.'],[' Mi piace uno stile ',A.stile&&low(A.stile),'.'],A.ha&&(A.ha.includes(ZERO)||!A.ha.length)?[' ','Parto da zero','.']:[' Ho già ',A.ha&&lista(A.ha),'.'],A.quando===INFO?[' ',INFO,'.']:[' Lo vorrei ',A.quando&&low(A.quando),'.']];
+const frase=()=>pezzi().map(p=>p[0]+p[1]+p[2]).join('').trim();
 const link=t=>`https://wa.me/${wa}`+(t?`?text=${encodeURIComponent(t)}`:'');
-/* ---------- passi ---------- */
-const step=n=>{i=n;$('stk').style.setProperty('--w',n*20);draw();
- const q=Q[n],pr=`<div class="prog" role="img" aria-label="${q?`Domanda ${n+1} di 5`:'Domande completate'}">${Q.map((_,j)=>`<i class="${j<=n?'y':''}"></i>`).join('')}</div>`;
- const back='<button class="btn" type="button" data-b>Indietro</button>';let b;
- $('cap').textContent=q?'Disegno indicativo: prende colore mentre rispondi.':'Questo è solo uno schizzo. Il sito vero lo progettiamo insieme.';
- if(!q)b=`<h2 tabindex="-1">Tutto pronto, manca solo l'<em>invio</em></h2><dl class="sum">${rows().map(r=>`<div><dt>${r[0]}</dt><dd>${h(r[1])}</dd></div>`).join('')}</dl><div class="nav" style="margin-top:0"><a class="btn on" target="_blank" rel="noopener" href="${h(link(msg()))}">Continua su WhatsApp</a>${back}</div><p class="note">Prima di inviare puoi rileggere e cambiare il messaggio. Questo sito non salva le tue risposte.</p>`;
- else if(q.f)b=`<h2 tabindex="-1">${q.q}</h2><form>${q.f.map(f=>`<label class="fld">${f[1]}<input id="f-${f[0]}" data-f="${f[0]}" maxlength="${f[3]}" placeholder="${f[2]}" value="${h(A[f[0]])}" autocomplete="${f[0]==='nome'?'organization':'off'}"></label>`).join('')}<div class="nav" style="margin-top:0"><button class="btn on">Avanti</button>${back}</div></form>`;
- else b=`<h2 tabindex="-1">${q.q}</h2><div class="opts">${q.o.map(o=>`<button type="button" data-o="${o[0]}" aria-pressed="${q.m?A.ha.includes(o[0]):A[q.k]===o[0]}"><b>${o[0]}</b>${o[1]||''}</button>`).join('')}</div>${q.m?'<p class="note">Puoi sceglierne più di una.</p>':''}<div class="nav">${q.m?'<button class="btn on" type="button" data-n>Avanti</button>':''}${back}</div>`;
- $('quiz').innerHTML=`<div class="step">${pr}${b}</div>`;
- $('quiz').querySelector('h2').focus({preventScroll:true});
- const y=$('quiz').getBoundingClientRect().top;if(y<68||y>innerHeight*.5)scrollBy({top:y-90,behavior:'instant'})};
-const home=$('quiz').innerHTML;
-const start=()=>{step(0)};
-$('quiz').addEventListener('click',e=>{const t=e.target;if(t.closest('#go'))return start();
- if(t.closest('[data-b]')){if(i===0){i=-1;$('quiz').innerHTML=home;$('stk').style.setProperty('--w',58);return}return step(i-1)}
- if(t.closest('[data-n]'))return step(i+1);
- const o=t.closest('[data-o]');if(!o)return;const v=o.dataset.o,q=Q[i];
- if(q.m){if(v==='Parto da zero')A.ha=A.ha.includes(v)?[]:[v];else{A.ha=A.ha.filter(x=>x!=='Parto da zero');A.ha=A.ha.includes(v)?A.ha.filter(x=>x!==v):[...A.ha,v]}
-  $('quiz').querySelectorAll('[data-o]').forEach(b=>b.setAttribute('aria-pressed',A.ha.includes(b.dataset.o)))}
- else{A[q.k]=v;step(i+1)}});
-$('quiz').addEventListener('input',e=>{const f=e.target.dataset.f;if(f){A[f]=e.target.value.trim();if(f==='nome')draw()}});
-$('quiz').addEventListener('submit',e=>{e.preventDefault();step(i+1)});
-$('go2').onclick=()=>{$('inizio').scrollIntoView();if(i<0)step(0)};
-draw();
+const next=()=>{const n=Q.findIndex(q=>q.k==='ha'?A.ha===null:!A[q.k]);return n<0?5:n};
+/* piu' la frase si allunga, piu' il corpo si stringe */
+const misura=x=>{const len=$('say').textContent.length+x,w=innerWidth,f=$('att'),lar=f?Math.floor((w-2*Math.max(18,w*.05))/(Math.max(f.value.length,14)*.55+.5)):999;$('say').style.setProperty('--fs',`min(${Math.max(lar,17)}px,clamp(${w<600?Math.max(29,54-len*.19):40}px,${Math.max(3.9,9.4-len*.036).toFixed(2)}vw,${Math.max(66,150-len*.62).toFixed(0)}px))`);if(f){const g=f.previousElementSibling;g.textContent=f.value||f.placeholder;f.style.width=Math.ceil(g.getBoundingClientRect().width+parseFloat(getComputedStyle(f).fontSize)*.25)+'px';if(f.selectionStart===f.value.length)requestAnimationFrame(()=>f.scrollLeft=0)}};
+const show=(n,focus=true)=>{i=n;const P=pezzi(),fin=n===5;let s='';
+ P.forEach((p,j)=>{const has=p[1]&&j!==n&&!(j===3&&A.ha===null);
+  if(has)s+=h(p[0])+`<span role="button" tabindex="0" class="f" data-go="${j}" title="Tocca per cambiare">${h(p[1]).replace(/-/g,'\u2060-\u2060')}</span>`+(p[2]?'\u2060'+p[2]:'');
+  else if(j===n)s+=`<span class="${used?'new':''}">`+h(j===3?' Ho già ':j===4?' Lo vorrei ':p[0])+(j===1?`<span class="fi"><i aria-hidden="true"></i><input id="att" maxlength="36" aria-label="Nome o tipo della tua attività" placeholder="la mia attività" autocomplete="organization" enterkeyhint="next" value="${h(A.att)}"></span>`:'<span class="gap" aria-label="da completare"></span>')+'</span>'});
+ $('say').innerHTML=s;misura(n===1?Math.max(16,(A.att||'').length+4):8);
+ $('kick').hidden=used;
+ const dots=used?`<span class="dots" role="img" aria-label="${fin?'Frase completa':`Passo ${n+1} di 5`}">${Q.map((_,j)=>`<i class="${j<n?'y':''}"></i>`).join('')}</span>`:'',back=used&&n>0&&!fin?'<button class="lnk" type="button" data-b>Indietro</button>':'';let b;
+ if(fin)b=`<div class="row"><a class="act on" target="_blank" rel="noopener" href="${h(link('Ciao Fanny! '+frase()))}">Mandamela su WhatsApp</a><button class="lnk" type="button" data-r>Ricomincia</button></div><p style="max-width:36em">Tocca una parola sottolineata per cambiarla. Il messaggio si apre già scritto e lo invii tu.</p>`;
+ else if(n===1)b=`<div class="row"><button class="act on" type="button" data-n>Avanti</button>${back}${dots}</div>`;
+ else{const q=Q[n],sel=x=>q.m?(A.ha||[]).includes(x):A[q.k]===x;b=`<div class="opts" role="group" aria-label="Scegli come continuare la frase">${q.o.map(o=>`<button type="button" data-o="${h(o)}" aria-pressed="${sel(o)}">${h(o)}</button>`).join('')}</div>${used||q.m?`<div class="row">${q.m?'<button class="act on" type="button" data-n>Avanti</button>':''}${back}${dots}</div>`:''}`}
+ $('pick').innerHTML=b;
+ if(focus){if(n===1)$('att').focus({preventScroll:true});else $('say').focus({preventScroll:true})}};
+const set=(k,v)=>{used=true;A[k]=v;if(k==='stile'){paint(low(v));dispatchEvent(new Event('colori'))}show(next())};
+const avanti=()=>{if(i===1)set('att',$('att').value.trim()||'la mia attività');else if(i===3)set('ha',A.ha||[])};
+$('pick').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const o=t.dataset.o;
+ if('n'in t.dataset)return avanti();
+ if('b'in t.dataset)return show(i-1);
+ if('r'in t.dataset){for(const k in A)delete A[k];A.ha=null;used=false;paint('base');dispatchEvent(new Event('colori'));return show(0)}
+ if(!o)return;
+ if(Q[i].m){let l=A.ha||[];l=o===ZERO?(l.includes(o)?[]:[o]):(l=l.filter(x=>x!==ZERO)).includes(o)?l.filter(x=>x!==o):[...l,o];A.ha=l;$('pick').querySelectorAll('[data-o]').forEach(b=>b.setAttribute('aria-pressed',l.includes(b.dataset.o)))}
+ else set(Q[i].k,o)});
+$('say').addEventListener('click',e=>{const t=e.target.closest('[data-go]');if(t)show(+t.dataset.go)});
+const campo=()=>{if($('att'))misura(Math.max(16,$('att').value.length+4))};
+$('say').addEventListener('input',campo);addEventListener('resize',campo);document.fonts?.ready.then(campo);
+$('say').addEventListener('keydown',e=>{const go=e.target.closest('[data-go]');if(go&&(e.key==='Enter'||e.key===' ')){e.preventDefault();return show(+go.dataset.go)}if(e.key==='Enter'&&e.target.id==='att'){e.preventDefault();avanti()}});
+show(0,false);
+/* ---------- servizi: ogni riga comincia la frase ---------- */
+const fr='<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="M10 38L38 10M14 10h24v24"/></svg>';
+$('srv').innerHTML=TIPI.map(t=>`<button type="button" class="srow" data-t="${t[0]}"><strong>${t[1]}</strong><span>${t[2]}</span>${fr}</button>`).join('');
+$('srv').onclick=e=>{const t=e.target.closest('[data-t]');if(t){$('inizio').scrollIntoView();set('tipo',t.dataset.t)}};
+$('again').onclick=()=>{$('inizio').scrollIntoView();show(next())};
 /* ---------- lavori ---------- */
-const P={
-respiro:{c:['#3f2a73','#fff','#ffc58f','#4f3590','#d6c3ff'],s:`<defs><radialGradient id="p1"><stop stop-color="#fff0d6"/><stop offset=".45" stop-color="#ffb36e"/><stop offset="1" stop-color="#ffb36e" stop-opacity="0"/></radialGradient><linearGradient id="p2" x2="0" y2="1"><stop stop-color="#38246b"/><stop offset="1" stop-color="#9d79d8"/></linearGradient></defs><path fill="url(#p2)" d="M0 0h300v360H0z"/><g fill="#fff"><circle cx="60" cy="110" r="2"/><circle cx="98" cy="52" r="1.500"/><circle cx="180" cy="34" r="2"/><circle cx="238" cy="88" r="1.500"/><circle cx="262" cy="160" r="2"/><circle cx="36" cy="190" r="1.500"/></g><circle cx="150" cy="190" r="104" fill="none" stroke="#fff" opacity=".45"/><circle id="orb" cx="150" cy="190" r="92" fill="url(#p1)"/><path d="M0 305q75-36 150-10t150-14v79H0z" fill="#4b3288"/><path d="M0 328q90-24 170-4t130-8v44H0z" fill="#2c1b56"/>`},
-strada:{c:['#ffd91a','#1b1709','#1b1709','#6b5600','#ffd91a'],s:`<path fill="#bfe4f2" d="M0 0h300v360H0z"/><circle cx="228" cy="92" r="30" fill="#fff6c2"/><path d="M0 218q60-60 120-28 60-62 180 16v60H0z" fill="#7fb7c9"/><path d="M0 236q100-26 300 0v50H0z" fill="#5d9a6b"/><path d="M128 236h44l108 124H20z" fill="#2b2a2e"/><path d="M147 246h6l2 18h-10zM144 276h12l3 28h-18zM139 318h22l5 42h-32z" fill="#fff"/><path d="M62 130h8v166h-8z" fill="#4a4a50"/><rect x="42" y="62" width="48" height="118" rx="12" fill="#1b1709"/><circle cx="66" cy="84" r="13" fill="#5a201c"/><circle cx="66" cy="121" r="21" fill="#ffd91a" opacity=".3"/><circle cx="66" cy="121" r="13" fill="#ffd91a"/><circle cx="66" cy="158" r="13" fill="#1d4a2c"/><path d="M176 296q2-32 16-36h48q14 4 18 36v24h-82z" fill="#d42b2b"/><path d="M190 286q3-18 9-19h34q7 1 11 19z" fill="#d8f0f7"/><path d="M176 304h82v16h-82z" fill="#a31d1d"/><rect x="200" y="302" width="34" height="11" rx="2" fill="#fff"/><circle cx="186" cy="303" r="5" fill="#ffe9a8"/><circle cx="248" cy="303" r="5" fill="#ffe9a8"/><path d="M180 320h16v12h-16zM238 320h16v12h-16z" fill="#151316"/><path d="M197 260h38v-10h-38z" fill="#fff"/>`},
-estetica:{c:['#f3c3cf','#3e1427','#8a1f4c','#8a1f4c','#f3c3cf'],s:`<defs><linearGradient id="s1" x2="0" y2="1"><stop stop-color="#ffe6dc"/><stop offset="1" stop-color="#f0a9bb"/></linearGradient><linearGradient id="s2"><stop stop-color="#fff"/><stop offset="1" stop-color="#eccbd2"/></linearGradient></defs><path fill="url(#s1)" d="M0 0h300v360H0z"/><circle cx="150" cy="150" r="92" fill="#fff5ef"/><g fill="none" stroke="#5f7d5b" stroke-width="4" stroke-linecap="round"><path d="M222 290q14-90-20-176"/></g><g fill="#7f9f78"><path d="M202 114q-34-10-40-42 36 4 40 42zM212 150q32-18 34-48-34 10-34 48zM218 192q-34-6-44-36 38 0 44 36zM224 226q32-14 38-46-36 8-38 46z"/></g><path d="M0 290h300v70H0z" fill="#c9708a"/><path d="M0 290h300v8H0z" fill="#e395a9"/><path d="M196 268h56l-8 62h-40z" fill="#8a1f4c"/><path d="M64 212h54v118H64z" fill="url(#s2)"/><path d="M76 186h30v26H76z" fill="#8a1f4c"/><path d="M84 160h14v26H84zM70 160h28v9H70z" fill="#3e1427"/><path d="M74 246h34v44H74z" fill="#f3c3cf"/><rect x="126" y="284" width="66" height="46" rx="8" fill="url(#s2)"/><rect x="122" y="268" width="74" height="19" rx="6" fill="#d9a35f"/>`},
-enoteca:{c:['#5b0f2a','#fff3ee','#ffb59a','#5b0f2a','#ffb59a'],s:`<defs><linearGradient id="e1" x2="0" y2="1"><stop stop-color="#ff9b6a"/><stop offset="1" stop-color="#ffd9a0"/></linearGradient><linearGradient id="e2"><stop stop-color="#1f3b2a"/><stop offset="1" stop-color="#0f2218"/></linearGradient></defs><path fill="url(#e1)" d="M0 0h300v360H0z"/><circle cx="205" cy="105" r="36" fill="#fff1cf"/><path d="M0 215Q70 190 122 132q12-10 24 0Q215 200 300 212v70H0z" fill="#b5506a"/><path d="M122 132q12-10 24 0l24 26-16-4-10 9-11-10-15 7-13-3z" fill="#ffe9dd"/><path d="M0 235q80-26 160-6t140-8v80H0z" fill="#8c2f52"/><path d="M0 290h300v70H0z" fill="#3d0a1d"/><path d="M0 290h300v7H0z" fill="#6d1c38"/><path d="M80 332V190q0-18 13-30 7-8 7-20V92h28v48q0 12 7 20 13 12 13 30v142z" fill="url(#e2)"/><path d="M98 88h32v30H98z" fill="#8c1a3f"/><path d="M80 212h68v70H80z" fill="#fff3ee"/><path d="M92 262q14-28 24-28t20 28z" fill="#b5506a"/><path d="M88 190q2-14 9-22v164h-9z" fill="#fff" opacity=".18"/><path d="M186 190h66q6 66-33 68t-33-68z" fill="#fff" opacity=".42"/><path d="M185 216h69q-2 40-35 42-32-2-34-42z" fill="#8c1a3f"/><ellipse cx="219.500" cy="216" rx="34.500" ry="6" fill="#b4304f"/><path d="M217 257h5v68h-5z" fill="#ffe3d6"/><ellipse cx="219.500" cy="327" rx="28" ry="6" fill="#ffe3d6"/>`},
-salotto:{c:['#12524a','#f2fbf7','#ffcf70','#12524a','#8fd8c4'],s:`<path id="wall" fill="#9dbba4" d="M0 0h300v360H0z" style="transition:fill .4s"/><path d="M174 84 112 300h176z" fill="#fff3c4" opacity=".28"/><path d="M0 292h300v68H0z" fill="#b98a5c"/><path d="M0 292h300v8H0z" fill="#f6efe4"/><ellipse cx="140" cy="334" rx="128" ry="17" fill="#f2e3cd"/><rect x="42" y="118" width="74" height="92" fill="#fff"/><path d="M50 126h58v76H50z" fill="#f6d9b8"/><circle cx="82" cy="152" r="13" fill="#d4572f"/><path d="M50 184q26-22 58 0v18H50z" fill="#12524a"/><path d="M226 98h5v230h-5z" fill="#2a2320"/><ellipse cx="228" cy="330" rx="24" ry="5" fill="#2a2320"/><path d="M206 60h45l18 48h-81z" fill="#ffcf70"/><path d="M206 60h14l-12 48h-20z" fill="#fff" opacity=".35"/><path d="M76 312h7v22h-7zM163 312h7v22h-7z" fill="#5b3a22"/><path d="M74 214q0-24 26-24h46q26 0 26 24v64H74z" fill="#e0a02c"/><path d="M60 250q0-14 14-14t14 14v26h70v-26q0-14 14-14t14 14v66H60z" fill="#c6861a"/><rect x="86" y="262" width="74" height="24" rx="9" fill="#f0b748"/>`}};
-const ok=u=>/^https?:\/\//.test(u||'');
-const jobs=l=>{$('jobs').innerHTML=l.map((p,n)=>{const t=P[p.disegno]||P.salotto,pre='j'+n+'-';return `<article class="pan band" style="background:${t.c[0]};color:${t.c[1]}"><div class="w"><div>${p.settore?`<p class="se">${h(p.settore)}</p>`:''}<h3>${h(p.nome)}</h3><p class="de">${h(p.descrizione)}</p>${ok(p.link)?`<a class="btn" style="background:${t.c[2]};color:${t.c[0]};border-color:${t.c[2]}" href="${h(p.link)}" target="_blank" rel="noopener">Visita il sito</a>`:''}</div><div class="arch"><svg viewBox="0 0 300 360" preserveAspectRatio="xMidYMin slice" aria-hidden="true">${t.s.replace(/id="(\w+)"/g,`id="${pre}$1"`).replace(/url\(#/g,'url(#'+pre)}</svg></div></div></article>`}).join('')};
-jobs([{"nome": "MiMesia", "settore": "Studio di psicologia a Cinisi", "descrizione": "Si apre con un cerchio del respiro da seguire. Poi i laboratori con il calendario, il diario e lo studio.", "link": "https://ewfevola.github.io/mimesia2/", "disegno": "respiro"}, {"nome": "Orlando Autoscuole", "settore": "Autoscuola di famiglia, Terrasini e Capaci", "descrizione": "Un simulatore d'esame già in prima pagina, tutte le patenti spiegate e le due sedi con orari e mappe.", "link": "https://fevolaweb.github.io/autoscuoleorlando/", "disegno": "strada"}]);
+const ok=u=>/^https?:\/\//.test(u||''),img=u=>h(String(u||'').replace(/^\//,'')),dom=u=>u.replace(/^https?:\/\//,'').replace(/\/$/,'');
+const LAVORI=[{"nome": "MiMesia", "settore": "Studio di psicologia a Cinisi", "descrizione": "Si apre con un cerchio del respiro da seguire. Poi laboratori, diario, pratiche guidate e galleria dello studio.", "link": "https://ewfevola.github.io/mimesia2/", "colore": "#c9b6ff", "schermata": "img/mimesia.webp", "schermata_telefono": "img/mimesia-telefono.webp"}, {"nome": "Orlando Autoscuole", "settore": "Autoscuola di famiglia, Terrasini e Capaci", "descrizione": "Un simulatore d'esame già in prima pagina, tutte le patenti spiegate e le due sedi a portata di mano.", "link": "https://fevolaweb.github.io/autoscuoleorlando/", "colore": "#fff200", "schermata": "img/orlando.webp", "schermata_telefono": "img/orlando-telefono.webp"}];
+const jobs=l=>{$('jobs').innerHTML=l.map(p=>{const c=/^#[0-9a-f]{6}$/i.test(p.colore)?p.colore:'#f7a8c4',[r,g,b]=rgb(c),dk=.299*r+.587*g+.114*b<.5,ik=dk?'#ffffff':'#17111a';
+ return `<article class="pj" style="background:${c};color:${ik};--pi:${ik};--pc:${c}"><div class="h"><h3>${h(p.nome)}</h3><div class="d"><p class="se">${h(p.settore)}</p><p>${h(p.descrizione)}</p>${ok(p.link)?`<a class="go" href="${h(p.link)}" target="_blank" rel="noopener">Visita il sito</a>`:''}</div></div>${p.schermata?`<div class="dev"><div class="br"><div class="t"><i></i><i></i><i></i></div><div class="vw"><img src="${img(p.schermata)}" alt="Il sito ${h(p.nome)} su computer" loading="lazy"></div></div>${p.schermata_telefono?`<div class="ph"><img src="${img(p.schermata_telefono)}" alt="Il sito ${h(p.nome)} su telefono" loading="lazy"></div>`:''}</div>`:''}</article>`}).join('')};
+jobs(LAVORI);
 /* ---------- contenuti dall'area riservata: se manca un file restano quelli scritti qui ---------- */
 const load=(n,f)=>fetch(`content/${n}.json`,{cache:'no-cache'}).then(x=>x.ok?x.json():null).then(d=>d&&f(d)).catch(()=>{});
-load('testi',d=>document.querySelectorAll('[data-k]').forEach(e=>{const v=d[e.dataset.k];if(typeof v==='string'&&v.trim())e.innerHTML=h(v).replace(/\*(.+?)\*/g,'<em>$1</em>')}));
-load('progetti',d=>d.progetti?.length&&jobs(d.progetti));
-const area=u=>{const m=location.hostname.match(/^(.+)\.github\.io$/),r=location.pathname.split('/')[1];$('area').href=ok(u)?u:m?`https://app.pagescms.org/github/${m[1]}/${r&&!r.includes('.html')?r:location.hostname}/main`:'https://app.pagescms.org'};area();
-load('contatti',d=>{let n=(d.whatsapp||'').replace(/\D/g,'').replace(/^00/,'');if(n.length===10&&n[0]==='3')n='39'+n;if(n)wa=n;$('wh').href=link();area(d.area_riservata);
- if(d.email)$('fc').innerHTML=`<a href="mailto:${h(d.email)}">${h(d.email)}</a>`;if(i===5)step(5)});
+load('testi',d=>document.querySelectorAll('[data-k]').forEach(e=>{const v=d[e.dataset.k];if(typeof v==='string'&&v.trim())e.textContent=v}));
+load('progetti',d=>{if(d.progetti?.length&&JSON.stringify(d.progetti)!==JSON.stringify(LAVORI))jobs(d.progetti)});
+load('contatti',d=>{let n=(d.whatsapp||'').replace(/\D/g,'').replace(/^00/,'');if(n.length===10&&n[0]==='3')n='39'+n;if(n)wa=n;$('wh').href=link();if(ok(d.area_riservata))$('area').href=d.area_riservata;
+ if(d.email)$('fc').innerHTML=`<a href="mailto:${h(d.email)}">${h(d.email)}</a>`;if(i===5)show(5,false)});
 $('yr').textContent=new Date().getFullYear();
 }
 </script>

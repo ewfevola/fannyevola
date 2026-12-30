@@ -3,16 +3,20 @@
     {
       "nome": "MiMesia",
       "settore": "Studio di psicologia a Cinisi",
-      "descrizione": "Si apre con un cerchio del respiro da seguire. Poi i laboratori con il calendario, il diario e lo studio.",
+      "descrizione": "Si apre con un cerchio del respiro da seguire. Poi laboratori, diario, pratiche guidate e galleria dello studio.",
       "link": "https://ewfevola.github.io/mimesia2/",
-      "disegno": "respiro"
+      "colore": "#c9b6ff",
+      "schermata": "img/mimesia.webp",
+      "schermata_telefono": "img/mimesia-telefono.webp"
     },
     {
       "nome": "Orlando Autoscuole",
       "settore": "Autoscuola di famiglia, Terrasini e Capaci",
-      "descrizione": "Un simulatore d'esame già in prima pagina, tutte le patenti spiegate e le due sedi con orari e mappe.",
+      "descrizione": "Un simulatore d'esame già in prima pagina, tutte le patenti spiegate e le due sedi a portata di mano.",
       "link": "https://fevolaweb.github.io/autoscuoleorlando/",
-      "disegno": "strada"
+      "colore": "#fff200",
+      "schermata": "img/orlando.webp",
+      "schermata_telefono": "img/orlando-telefono.webp"
     }
   ]
 }

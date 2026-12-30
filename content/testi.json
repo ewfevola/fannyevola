@@ -1,0 +1,46 @@
+{
+  "apertura": {
+    "titolo": "Scrivi il tuo nome e guarda nascere il tuo *sito*"
+  },
+  "progetti": {
+    "titolo": "Ogni lavoro ha un'*idea* sua",
+    "testo": "Scorri: ogni progetto prende tutto lo schermo. Le illustrazioni sono interpretazioni, non schermate dei siti."
+  },
+  "tecnica": {
+    "titolo": "Bello fuori, solido *dentro*",
+    "testo": "Qui vedi i dati del sito che stai componendo: cambia nome o mestiere in alto e cambiano anche loro. Accanto, le misure di questa pagina prese adesso sul tuo dispositivo."
+  },
+  "servizi": {
+    "titolo": "Che cosa posso *creare* per te",
+    "nome1": "Siti web",
+    "testo1": "<path d=\"M50 30h220v140H50z\" fill=\"#fff\"/><path d=\"M50 30h220v16H50z\" fill=\"#8a1f4c\"/><path d=\"M176 156V104a36 36 0 0 1 72 0v52z\" fill=\"#ffb59a\"/><rect x=\"70\" y=\"72\" width=\"86\" height=\"12\" rx=\"6\" fill=\"#3e1427\"/><rect x=\"70\" y=\"92\" width=\"64\" height=\"12\" rx=\"6\" fill=\"#8a1f4c\"/><rect x=\"70\" y=\"122\" width=\"54\" height=\"20\" rx=\"10\" fill=\"#3e1427\"/></svg><h3 data-k=\"servizi.nome1\">Siti web</h3><p>Vetrina, prenotazioni o negozio online. Grafica pensata per te e contenuti che aggiorni da un'area riservata.",
+    "nome2": "Gestionali",
+    "testo2": "<path d=\"M36 28h248v142H36z\" fill=\"#fff\"/><path d=\"M36 28h56v142H36z\" fill=\"#1f3d2e\"/><g fill=\"#8fb083\"><path d=\"M48 48h30v6H48zM48 66h24v6H48zM48 84h28v6H48z\"/></g><g fill=\"#3d7046\"><path d=\"M112 118h22v36h-22zM146 96h22v58h-22zM180 106h22v48h-22zM214 76h22v78h-22z\"/></g><path d=\"M248 60h22v94h-22z\" fill=\"#f5c93f\"/><path d=\"M112 46h80v9h-80z\" fill=\"#1f3d2e\"/></svg><h3 data-k=\"servizi.nome2\">Gestionali</h3><p>Clienti, costi, documenti e scadenze in un posto solo, organizzati come lavora la tua impresa.",
+    "nome3": "Web app",
+    "testo3": "<path d=\"M110 170V36q0-16 16-16h68q16 0 16 16v134z\" fill=\"#1b2e24\"/><path d=\"M118 170V38q0-10 10-10h64q10 0 10 10v132z\" fill=\"#fff\"/><g fill=\"#e4efdc\"><rect x=\"128\" y=\"62\" width=\"64\" height=\"24\" rx=\"6\"/><rect x=\"128\" y=\"94\" width=\"64\" height=\"24\" rx=\"6\"/><rect x=\"128\" y=\"126\" width=\"64\" height=\"24\" rx=\"6\"/></g><path d=\"M128 42h40v8h-40z\" fill=\"#1b2e24\"/><g fill=\"none\" stroke=\"#3d7046\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M172 74l5 5 9-10M172 106l5 5 9-10\"/></g><circle cx=\"179\" cy=\"138\" r=\"6\" fill=\"#c8684a\"/></svg><h3 data-k=\"servizi.nome3\">Web app</h3><p>Presenze, liste, quiz e procedure da usare dal telefono, senza installare programmi complicati."
+  },
+  "chi_sono": {
+    "titolo": "Prima ascolto, poi *progetto*",
+    "testo1": "Vivo in Sicilia, studio ingegneria informatica e mi occupo ogni giorno di portare le aziende al digitale.",
+    "testo2": "Parto sempre dalla stessa domanda: che cosa dovrebbe riuscire a fare chi apre il tuo sito o il tuo gestionale? Il resto nasce da lì."
+  },
+  "metodo": {
+    "titolo": "Dalla prima chiacchierata al sito *online*",
+    "nome1": "Ci conosciamo",
+    "testo1": "Mi racconti l'attività, i clienti e che cosa ti chiedono più spesso.",
+    "nome2": "Scegli lo stile",
+    "testo2": "Colori, caratteri e atmosfera si decidono insieme, prima di costruire le pagine.",
+    "nome3": "Provi l'anteprima",
+    "testo3": "Navighi il sito vero dal tuo telefono e mi dici che cosa cambiare.",
+    "nome4": "Andiamo online",
+    "testo4": "Collego il dominio e ti mostro come aggiornare testi e foto dall'area riservata."
+  },
+  "pacchetti": {
+    "titolo": "Tre pacchetti per il sito, uno è il *tuo*",
+    "testo": "Mi racconti che cosa ti serve e ricevi un preventivo su misura. Nessun canone mensile, dominio del primo anno incluso."
+  },
+  "contatti": {
+    "titolo": "Raccontami la tua *attività*",
+    "testo": "Due righe bastano: che attività hai, che cosa vorresti migliorare e dove posso risponderti. Ti rispondo con qualche domanda e una proposta."
+  }
+}

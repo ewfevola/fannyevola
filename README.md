@@ -9,14 +9,14 @@ Sito statico: basta caricarlo, non c'è nulla da compilare.
 4. **Settings > Pages > Deploy from a branch**, scegli `main` e `/ (root)`, poi **Save**.
 5. Dopo qualche minuto il sito è su `https://TUO-NOME-UTENTE.github.io/fannyevola/`.
 
-## Prima cosa da fare
-Apri `content/contatti.json` (oppure l'area riservata) e scrivi email e WhatsApp. Finché sono vuoti, il modulo permette solo di copiare il messaggio.
+## Contatti
+Il numero WhatsApp è in `content/contatti.json` e si cambia anche dall'area riservata.
 
 ## Area riservata
 Il link in fondo al sito apre Pages CMS sul repository giusto. La prima volta autorizza Pages CMS ad accedere al repository. Con un dominio tuo, scrivi in "Indirizzo area riservata": `https://app.pagescms.org/github/NOME-UTENTE/REPOSITORY/main`.
 
 ## File
 - `index.html`: pagina, grafica e funzioni
-- `content/`: testi, progetti, pacchetti e contatti
+- `content/`: testi, lavori e contatti
 - `fonts/`: caratteri con le loro licenze
 - `.pages.yml`: campi dell'area riservata

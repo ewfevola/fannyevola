@@ -13,45 +13,6 @@
       "descrizione": "Un simulatore d'esame già in prima pagina, tutte le patenti spiegate e le due sedi con orari e mappe.",
       "link": "https://fevolaweb.github.io/autoscuoleorlando/",
       "disegno": "strada"
-    },
-    {
-      "nome": "Centro estetico",
-      "settore": "",
-      "descrizione": "Grafica tutta nuova che conserva il negozio online: percorsi viso e corpo da una parte, prodotti e pagamenti dall'altra.",
-      "link": "",
-      "disegno": "estetica"
-    },
-    {
-      "nome": "Enoteca",
-      "settore": "",
-      "descrizione": "Un abbinatore che dal piatto porta alla bottiglia, idee regalo per occasione e budget, prenotazione delle degustazioni.",
-      "link": "",
-      "disegno": "enoteca"
-    },
-    {
-      "nome": "Articoli d'arredo",
-      "settore": "",
-      "descrizione": "Il cliente sceglie il colore della sua parete e vede subito che effetto fa il pezzo che gli piace.",
-      "link": "",
-      "disegno": "salotto"
-    }
-  ],
-  "altri": [
-    {
-      "nome": "Gestionale su misura",
-      "testo": "Per un'impresa edile: personale, costi per cantiere e fatture in un posto solo."
-    },
-    {
-      "nome": "App presenze",
-      "testo": "Entrate e uscite della squadra dal telefono, con esportazione in Excel."
-    },
-    {
-      "nome": "Palestre d'esame",
-      "testo": "Quiz ed esercizi guidati di Java, algoritmi, fisica e biologia."
-    },
-    {
-      "nome": "SmartCasa",
-      "testo": "Agenda, spesa e faccende condivise da chi vive insieme."
     }
   ]
 }

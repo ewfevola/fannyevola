@@ -1,0 +1,20 @@
+{
+  "domande": [
+    {
+      "domanda": "Potrò modificare il sito in autonomia?",
+      "risposta": "Sì. Dal link \"Area riservata\" cambi testi, foto e orari senza toccare il codice. Se preferisci, ci penso io."
+    },
+    {
+      "domanda": "Quanto costa?",
+      "risposta": "Dipende dalla versione, dalle pagine e dalle funzioni. Dopo le tue risposte ti preparo un preventivo su misura, senza canoni mensili."
+    },
+    {
+      "domanda": "Dominio e hosting sono compresi?",
+      "risposta": "Il dominio del primo anno è incluso. L'hosting di solito lo acquisti tu, così resta intestato a te: ti dico quale serve e lo colleghiamo insieme."
+    },
+    {
+      "domanda": "Ho già un sito. Si può rifare?",
+      "risposta": "Sì. Si può cambiare la grafica conservando il dominio e, se c'è, il negozio online."
+    }
+  ]
+}

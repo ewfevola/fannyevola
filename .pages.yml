@@ -18,9 +18,50 @@ content:
           - { name: settore, label: "Settore e luogo", type: string }
           - { name: descrizione, label: "Descrizione", type: text }
           - { name: link, label: "Link al sito, completo di https://", type: string }
-          - { name: colore, label: "Colore di sfondo, per esempio #c9b6ff", type: string }
+          - name: dettagli
+            label: Scheda del lavoro
+            type: object
+            list: true
+            fields:
+              - { name: voce, label: "Voce", type: string }
+              - { name: valore, label: "Valore", type: string }
           - { name: schermata, label: "Schermata da computer", type: image }
           - { name: schermata_telefono, label: "Schermata da telefono", type: image }
+      - name: altri
+        label: Non solo siti
+        type: object
+        list: true
+        fields:
+          - { name: nome, label: "Nome", type: string }
+          - { name: testo, label: "Testo", type: text }
+  - name: versioni
+    label: Versioni del sito
+    description: "Devono restare tre, in ordine dalla più semplice alla più completa"
+    type: file
+    path: content/versioni.json
+    format: json
+    fields:
+      - name: versioni
+        label: Versioni
+        type: object
+        list: true
+        fields:
+          - { name: nome, label: "Nome", type: string }
+          - { name: testo, label: "Descrizione", type: string }
+          - { name: voci, label: "Che cosa include", type: string, list: true }
+  - name: domande
+    label: Domande frequenti
+    type: file
+    path: content/domande.json
+    format: json
+    fields:
+      - name: domande
+        label: Domande
+        type: object
+        list: true
+        fields:
+          - { name: domanda, label: "Domanda", type: string }
+          - { name: risposta, label: "Risposta", type: text }
   - name: contatti
     label: Contatti
     type: file
@@ -36,6 +77,14 @@ content:
     path: content/testi.json
     format: json
     fields:
-      - { name: apertura, label: "Frase di apertura", type: text }
-      - { name: titolo_servizi, label: "Titolo dei servizi", type: string }
-      - { name: chi_sono, label: "Chi sono", type: text }
+      - { name: titolo, label: "Titolo (puoi andare a capo)", type: text }
+      - { name: titolo_lavori, label: "Titolo lavori", type: string }
+      - { name: testo_lavori, label: "Testo lavori", type: text }
+      - { name: titolo_servizi, label: "Titolo servizi", type: string }
+      - { name: testo_servizi, label: "Testo servizi", type: text }
+      - { name: titolo_chi, label: "Titolo chi", type: string }
+      - { name: chi_1, label: "Chi 1", type: text }
+      - { name: chi_2, label: "Chi 2", type: text }
+      - { name: titolo_versioni, label: "Titolo versioni", type: string }
+      - { name: testo_versioni, label: "Testo versioni", type: text }
+      - { name: nota_versioni, label: "Nota sotto le versioni", type: text }

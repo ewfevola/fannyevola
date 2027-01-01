@@ -2,8 +2,8 @@
 
 Sito statico, senza nulla da compilare.
 
-## Pubblicazione su Cloudflare Pages
-Collega questo repository, ramo `main`. Build command: `exit 0`. Build output directory: `/`.
+## Pubblicazione
+GitHub Pages, ramo `main`, cartella `/ (root)`.
 
 ## File
 - `index.html`: pagina, grafica e funzioni

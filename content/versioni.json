@@ -1,0 +1,33 @@
+{
+  "versioni": [
+    {
+      "nome": "Standard",
+      "testo": "Per presentarti bene e farti contattare.",
+      "voci": [
+        "4 pagine",
+        "Grafica su misura",
+        "Contatti, orari e mappa"
+      ]
+    },
+    {
+      "nome": "Advanced",
+      "testo": "Per raccontare tutto quello che fai.",
+      "voci": [
+        "7 pagine",
+        "Moodboard: lo stile si sceglie insieme",
+        "Grafica su misura",
+        "Contatti, orari e mappa"
+      ]
+    },
+    {
+      "nome": "Premium",
+      "testo": "Per un sito che lavora insieme a te.",
+      "voci": [
+        "Progetto personalizzato",
+        "Prenotazioni e blog",
+        "Più lingue e audio",
+        "Strumenti interattivi"
+      ]
+    }
+  ]
+}

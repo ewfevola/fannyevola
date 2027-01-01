@@ -2,21 +2,79 @@
   "progetti": [
     {
       "nome": "MiMesia",
-      "settore": "Studio di psicologia a Cinisi",
-      "descrizione": "Si apre con un cerchio del respiro da seguire. Poi laboratori, diario, pratiche guidate e galleria dello studio.",
+      "descrizione": "Lo studio di una psicologa a Cinisi. Prima ancora di leggere, il sito invita a fermarsi e respirare.",
       "link": "https://ewfevola.github.io/mimesia2/",
-      "colore": "#c9b6ff",
+      "dettagli": [
+        {
+          "voce": "Settore",
+          "valore": "Psicologia e psicoterapia"
+        },
+        {
+          "voce": "Menu",
+          "valore": "10 sezioni"
+        },
+        {
+          "voce": "Funzione",
+          "valore": "Cerchio del respiro con musica"
+        },
+        {
+          "voce": "In più",
+          "valore": "Promemoria nel calendario, laboratori, diario"
+        },
+        {
+          "voce": "Contenuti",
+          "valore": "Modificabili dallo studio"
+        }
+      ],
       "schermata": "img/mimesia.webp",
       "schermata_telefono": "img/mimesia-telefono.webp"
     },
     {
       "nome": "Orlando Autoscuole",
-      "settore": "Autoscuola di famiglia, Terrasini e Capaci",
-      "descrizione": "Un simulatore d'esame già in prima pagina, tutte le patenti spiegate e le due sedi a portata di mano.",
+      "descrizione": "Una famiglia di istruttori con due sedi, Terrasini e Capaci. Chi arriva può mettersi subito alla prova.",
       "link": "https://fevolaweb.github.io/autoscuoleorlando/",
-      "colore": "#fff200",
+      "dettagli": [
+        {
+          "voce": "Settore",
+          "valore": "Autoscuola"
+        },
+        {
+          "voce": "Menu",
+          "valore": "5 sezioni"
+        },
+        {
+          "voce": "Funzione",
+          "valore": "Simulatore dell'esame di teoria"
+        },
+        {
+          "voce": "In più",
+          "valore": "Patenti, aule, sedi e orari"
+        },
+        {
+          "voce": "Contenuti",
+          "valore": "Modificabili dai titolari"
+        }
+      ],
       "schermata": "img/orlando.webp",
       "schermata_telefono": "img/orlando-telefono.webp"
+    }
+  ],
+  "altri": [
+    {
+      "nome": "Gestionale su misura",
+      "testo": "Personale, costi per cantiere e fatture in un posto solo."
+    },
+    {
+      "nome": "App presenze",
+      "testo": "Entrate e uscite della squadra dal telefono, con esportazione in Excel."
+    },
+    {
+      "nome": "Palestre d'esame",
+      "testo": "Quiz ed esercizi guidati di Java, algoritmi, fisica e biologia."
+    },
+    {
+      "nome": "SmartCasa",
+      "testo": "Agenda, spesa e faccende condivise da chi vive insieme."
     }
   ]
 }

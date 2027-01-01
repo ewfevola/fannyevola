@@ -19,7 +19,7 @@
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:63px}
 body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
-h1,h2,h3{font-family:Gabarito,system-ui,sans-serif}h1,h2{font-weight:600;letter-spacing:-.025em;line-height:1.04;text-wrap:balance}h2{font-size:clamp(32px,4.4vw,60px)}h3{font-weight:600;letter-spacing:-.02em;font-size:21px;line-height:1.25}
+h1,h2,h3{font-family:Gabarito,system-ui,sans-serif}h1,h2{font-weight:600;letter-spacing:-.025em;line-height:1.04;text-wrap:balance}h2{font-size:clamp(29px,3.3vw,46px)}h3{font-weight:600;letter-spacing:-.02em;font-size:21px;line-height:1.25}
 a{color:inherit}button,input{font:inherit;color:inherit}
 .w{max-width:1440px;margin:0 auto;padding-inline:var(--g)}.soft{color:var(--soft)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:99px;border:1px solid var(--fg);background:var(--fg);color:var(--bg);font-weight:500;text-decoration:none;cursor:pointer;transition:background .15s,color .15s}
@@ -31,18 +31,19 @@ header{position:sticky;top:0;z-index:9;background:#17100e;color:#fff4ea;--soft:#
 header .w{display:flex;align-items:center;gap:clamp(14px,2.2vw,32px);height:64px}
 .logo{display:flex;align-items:center;gap:11px;font-weight:600;font-size:18px;letter-spacing:-.02em;text-decoration:none;margin-right:auto}.logo svg{width:28px;height:28px}
 nav a:not(.btn){text-decoration:none;color:var(--soft);padding:10px 0}nav a:not(.btn):hover{color:var(--fg)}nav{display:flex;align-items:center;gap:clamp(14px,2vw,30px)}
-nav .btn{min-height:42px;padding:0 18px}@media(max-width:760px){nav a:not(.btn){display:none}}
+nav .btn{min-height:42px;padding:0 18px}@media(max-width:760px){nav{gap:14px}nav a:not(.btn):not([href="#chi"]){display:none}nav .btn{padding:0 15px}}
 
 </style>
 </head>
 <body>
-<header><div class="w"><a class="logo" href="#inizio"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="currentColor"/><path d="M8 21V7h12v3.600h-8v2.900h7v3.500h-7V21z" fill="var(--bg)"/></svg>Fanny Evola</a><nav aria-label="Menu"><a href="#lavori">Lavori</a><a href="#servizi">Servizi</a><a href="#versioni">Versioni</a><a href="#metodo">Metodo</a><a href="#chi">Chi sono</a><a class="btn" id="wh" href="https://wa.me/393755599279" target="_blank" rel="noopener">WhatsApp</a></nav></div></header>
+<header><div class="w"><a class="logo" href="#inizio"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="currentColor"/><path d="M8 21V7h12v3.600h-8v2.900h7v3.500h-7V21z" fill="var(--bg)"/></svg>Fanny Evola</a><nav aria-label="Menu"><a href="#lavori">Lavori</a><a href="#versioni">Versioni</a><a href="#chi">Chi sono</a><a class="btn" id="wh" href="https://wa.me/393755599279" target="_blank" rel="noopener">WhatsApp</a></nav></div></header>
 <main>
+<div id="p-home">
 <style>
 .hero{position:relative;background:#17100e;color:#fff4ea;overflow:clip;--k0:#ff7f5c;--k1:#ffc48f;--k2:#f59ac0;--k3:#ffe08c;--rr:9px;isolation:isolate}
 .hero::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(#4b3a33 1.1px,transparent 1.4px) 0 0/26px 26px;opacity:.75}
 .spot{position:absolute;z-index:-1;left:0;top:0;width:1100px;height:1100px;margin:-550px 0 0 -550px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--k0) 26%,transparent),transparent 62%);transform:translate(var(--sx,68vw),var(--sy,44vh));pointer-events:none}
-.stage{position:relative;display:grid;grid-template-columns:minmax(0,500px) minmax(0,1fr);gap:clamp(36px,5vw,84px);min-height:max(700px,calc(100svh - 64px));padding-block:clamp(28px,4vh,56px)}
+.stage{position:relative;display:grid;grid-template-columns:minmax(0,500px) minmax(0,1fr);gap:clamp(36px,5vw,84px);min-height:max(660px,min(calc(100svh - 64px),860px));padding-block:clamp(28px,4vh,56px)}
 #gr{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
 .left{position:relative;display:flex;flex-direction:column;justify-content:center;gap:26px}
 .left h1{font-size:clamp(33px,3.5vw,51px);line-height:1.06;white-space:pre-line}
@@ -69,7 +70,7 @@ nav .btn{min-height:42px;padding:0 18px}@media(max-width:760px){nav a:not(.btn){
 .bx{fill:#231815;stroke:#6b554b;stroke-width:1.3}.lt{fill:none;stroke-width:3;opacity:0;animation:lt 3.6s linear infinite}@keyframes lt{0%,58%{opacity:0}68%{opacity:1}to{opacity:0}}
 .b1{fill:#46352e}.b2{fill:#77604f}.bk{fill:var(--n,#ff7f5c)}.lb{fill:#fff4ea;font:600 16px Gabarito,sans-serif}.ch{fill:#231815;stroke-width:1.5}.ctx{fill:#fff4ea;font:500 14.5px Geist,sans-serif}
 @media(prefers-reduced-motion:reduce){.fw,.fl{stroke-dasharray:none;stroke-dashoffset:0;opacity:.55}.fw{display:none}}
-@media(max-width:980px){.stage{grid-template-columns:minmax(0,1fr);gap:46px;min-height:0;padding-block:26px 40px}.left{gap:20px}.card::after{right:50%;margin-right:-9px;top:auto;bottom:-9px}.spot{--sx:50vw;--sy:900px}}
+@media(max-width:980px){.stage{grid-template-columns:minmax(0,1fr);gap:34px;min-height:0;padding-block:22px 32px}.left{gap:20px}.card::after{right:50%;margin-right:-9px;top:auto;bottom:-9px}.spot{--sx:50vw;--sy:900px}}
 @media(max-width:480px){.card{padding:17px;border-radius:22px}.ops button{padding:10px 12px;min-height:66px}.card h2{font-size:24px}}
 </style>
 <section class="hero" id="inizio"><div class="spot" id="spot"></div><div class="w"><div class="stage" id="stage">
@@ -80,55 +81,33 @@ Che cosa costruiamo?</h1><div class="card" id="card"></div><div class="ans" id="
 </div></div></section>
 
 <style>
-.sec{padding-block:clamp(64px,8vw,128px)}.hd{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:14px 48px;align-items:end;margin-bottom:clamp(28px,3.6vw,56px)}
+.sec{padding-block:clamp(44px,5vw,80px)}.hd{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:14px 48px;align-items:end;margin-bottom:clamp(20px,2.4vw,36px)}
 @media(max-width:820px){.hd{grid-template-columns:minmax(0,1fr)}}
 .dark{background:#17100e;color:#fff4ea;--line:#3c2d27;--soft:#c9b3a6;--ac:#ff9472}
-.pj{border-top:1px solid var(--line);padding-block:clamp(28px,3.4vw,52px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px clamp(28px,4vw,72px)}
-.pj h3{font-size:clamp(30px,3.2vw,46px);letter-spacing:-.04em;line-height:1.05;margin-bottom:12px}
-.pj dl{margin:22px 0}.pj dl div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;border-top:1px solid var(--line);padding:11px 0}.pj dt{color:var(--soft)}
-.pj .btn{background:#fff4ea;color:#17100e;border-color:#fff4ea}.pj .btn:hover{background:var(--ac);border-color:var(--ac)}
-.dev{position:relative;padding-right:9%;align-self:start}
-.br{border:1px solid #59453c;border-radius:12px;overflow:hidden;background:#231815}.br p{display:flex;align-items:center;gap:7px;height:38px;padding:0 14px;font:400 14px Geist,sans-serif;color:#c9b3a6;border-bottom:1px solid #3c2d27}.br p i{width:9px;height:9px;border-radius:50%;background:#6b554b}.br p span{margin-left:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.vw{container-type:size;aspect-ratio:16/9.8;overflow:hidden}.vw img{width:100%;display:block}
-.ph{position:absolute;right:0;bottom:-22px;width:21%;border:5px solid #3c2d27;border-radius:clamp(14px,1.9vw,28px);overflow:hidden;background:#000;box-shadow:0 20px 50px #000}.ph img{width:100%;display:block}
-@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.vw{view-timeline:--v}.vw img{animation:pan linear both;animation-timeline:--v;animation-range:contain 10% cover 95%}}}@keyframes pan{to{transform:translateY(calc(-100% + 100cqh))}}
-@media(max-width:900px){.pj{grid-template-columns:minmax(0,1fr)}.ph{width:28%}}
+.pjs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.pj{background:#231815;border:1px solid #59453c;border-radius:26px;overflow:hidden;display:flex;flex-direction:column}
+.pj .tx{padding:22px 24px 24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;align-items:end;flex:1}
+.pj h3{font-size:clamp(25px,2.3vw,34px);letter-spacing:-.02em;line-height:1.05}.pj .tx p{grid-column:1;align-self:start}
+.pj .btn{grid-column:2;grid-row:1/3;background:#fff4ea;color:#21140f;border-color:#fff4ea}.pj .btn:hover{background:#ff9472;border-color:#ff9472}
+.sh{position:relative;aspect-ratio:16/8.8;overflow:hidden;background:#17100e;border-bottom:1px solid #3c2d27}.sh>img{width:100%;display:block}
+.sh .ph{position:absolute;right:5%;bottom:-16%;width:19%;border:4px solid #3c2d27;border-radius:clamp(12px,1.5vw,22px);overflow:hidden;box-shadow:0 14px 40px #000}.ph img{width:100%;display:block}
+@media(max-width:900px){.pjs,.vg{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;margin-inline:calc(var(--g)*-1);padding-inline:var(--g);scroll-padding-inline:var(--g);scrollbar-width:none}.pjs::-webkit-scrollbar,.vg::-webkit-scrollbar{display:none}.pj,.vc{flex:0 0 min(84%,420px);scroll-snap-align:start}.pj .tx{grid-template-columns:minmax(0,1fr);padding:18px;align-content:start}.pj .tx p{margin-bottom:10px}.pj .btn{grid-column:1;grid-row:auto;align-self:end;justify-self:start}.sh{aspect-ratio:16/10}}
 </style>
-<section class="sec dark" id="lavori"><div class="w"><div class="hd"><h2 data-k="titolo_lavori">Lavori online, da provare</h2><p class="soft" data-k="testo_lavori">Non sono modelli riadattati: ognuno ha una funzione pensata per chi lo visita.</p></div><div id="jobs"></div></div></section>
-
-<style>
-.gd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:18px;overflow:hidden;gap:1px;background:var(--line)}
-.gd>*{background:var(--bg);padding:clamp(20px,2vw,30px);display:flex;flex-direction:column;gap:10px;align-items:flex-start}
-.gd svg{width:100%;height:auto;border-radius:10px;background:#17100e;margin-bottom:10px;}
-.gd li{display:flex;gap:10px;color:var(--soft)}.gd li::before{content:"";width:7px;height:7px;margin-top:.6em;border-radius:2px;background:var(--ac);flex:none}
-.gd button{margin-top:auto;border:0;background:none;padding:12px 0 0;min-height:44px;font-weight:500;color:var(--ac);cursor:pointer}.gd button:hover{text-decoration:underline;text-underline-offset:4px}
-.gd .cta{background:var(--fg);color:var(--bg);justify-content:flex-end}.gd .cta h3{font-size:clamp(24px,2.3vw,34px);letter-spacing:-.035em;line-height:1.1}.gd .cta .btn{margin-top:14px;background:var(--bg);color:var(--fg);border-color:var(--bg);padding:0 22px}
-@media(max-width:980px){.gd{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.gd{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="sec" id="servizi"><div class="w"><div class="hd"><h2 data-k="titolo_servizi">Che cosa posso costruire</h2><p class="soft" data-k="testo_servizi">Ogni progetto parte da una base solida e si adatta a come lavori tu.</p></div><div class="gd" id="srv"></div></div></section>
+<section class="sec dark" id="lavori"><div class="w"><div class="hd"><h2 data-k="titolo_lavori">Lavori online, da provare</h2><p class="soft" data-k="testo_lavori">Non sono modelli riadattati: ognuno ha una funzione pensata per chi lo visita.</p></div><div class="pjs" id="jobs"></div></div></section>
 
 <style>
 .vs{--k0:#ff7f5c;--k1:#ffc48f;--k2:#f59ac0;--k3:#ffe08c;background:#17100e radial-gradient(#4b3a33 1.1px,transparent 1.4px) 0 0/26px 26px}
 .vg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
-.vc{background:#231815;border:1px solid #59453c;border-radius:26px;padding:24px;display:flex;flex-direction:column;gap:14px;transition:border-color .2s,transform .2s}.vc:hover{border-color:var(--z);transform:translateY(-4px)}
-.vc svg{width:100%;height:auto;display:block}.vc h3{font-size:clamp(32px,3vw,42px);letter-spacing:-.025em;line-height:1}
-.vc ul{display:grid;gap:0;flex:1;align-content:start}.vc li{display:flex;gap:12px;align-items:baseline;border-top:1px solid #3c2d27;padding:11px 0}.vc li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--z);flex:none}
+.vc{background:#231815;border:1px solid #59453c;border-radius:26px;padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;transition:border-color .2s,transform .2s}.vc:hover{border-color:var(--z);transform:translateY(-4px)}
+.vc svg{width:100%;height:auto;display:block}.vc h3{font-size:clamp(27px,2.4vw,34px);letter-spacing:-.025em;line-height:1}
+.vc ul{display:grid;gap:0;flex:1;align-content:start}.vc li{display:flex;gap:12px;align-items:baseline;border-top:1px solid #3c2d27;padding:8px 0}.vc li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--z);flex:none}
 .vc .btn{background:#fff4ea;color:#21140f;border-color:#fff4ea}.vc .btn:hover{background:var(--z);border-color:var(--z);color:#21140f}
-.all{margin-top:22px;color:#c9b3a6}
-@media(max-width:900px){.vg{grid-template-columns:minmax(0,1fr)}}
+.all{margin-top:18px;font-size:16px;color:#c9b3a6}
 </style>
 <section class="sec dark vs" id="versioni"><div class="w"><div class="hd"><h2 data-k="titolo_versioni">Tre versioni, scegli quanto deve fare</h2><p class="soft" data-k="testo_versioni">Si parte da quello che ti serve adesso. Se il lavoro cresce, il sito può crescere con te.</p></div><div class="vg" id="ver"></div><p class="all" data-k="nota_versioni">In tutte: sito adatto a telefono e computer, area riservata per aggiornarlo e dominio incluso il primo anno.</p></div></section>
 
-<style>
-.st{background:var(--pan);border-block:1px solid var(--line)}
-.st ol{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));counter-reset:s}
-.st li{counter-increment:s;border-top:2px solid var(--fg);padding:20px 22px 0 0;position:relative}.st li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 4px var(--pan)}
-.st h3{margin-bottom:8px}.st em{font-style:normal;display:block;margin-top:12px;font-size:15px;font-weight:500}
-@media(max-width:980px){.st ol{grid-template-columns:minmax(0,1fr)}.st li{border-top:0;border-left:2px solid var(--fg);padding:0 0 28px 26px}.st li:last-child{padding-bottom:0}.st li::before{top:7px;left:-7px}}
-</style>
-<section class="sec st" id="metodo"><div class="w"><div class="hd"><h2>Dal primo messaggio al sito online</h2><p class="soft">A ogni passo sai che cosa ricevi e che cosa serve da te.</p></div>
-<ol><li><h3>Ascolto</h3><p class="soft">Partiamo dalle tue risposte e da come lavori oggi.</p><em>Ricevi: un preventivo chiaro</em></li><li><h3>Struttura</h3><p class="soft">Decidiamo pagine, percorsi e funzioni.</p><em>Ricevi: lo schema definitivo</em></li><li><h3>Grafica</h3><p class="soft">Colori, caratteri e immagini prendono forma.</p><em>Ricevi: la proposta visiva</em></li><li><h3>Sviluppo</h3><p class="soft">Costruisco il sito e lo provi dal telefono.</p><em>Ricevi: un'anteprima navigabile</em></li><li><h3>Online</h3><p class="soft">Collego il dominio e ti mostro come aggiornarlo.</p><em>Ricevi: sito e area riservata</em></li></ol></div></section>
 
+</div>
 <style>
 .ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:36px clamp(32px,6vw,104px)}
 .ab .p{display:grid;gap:18px;font-size:19px;margin-top:22px}
@@ -136,13 +115,25 @@ Che cosa costruiamo?</h1><div class="card" id="card"></div><div class="ans" id="
 .rows>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:4px 24px}.rows dt{font-weight:500}.rows dd{color:var(--soft)}
 summary{cursor:pointer;font-weight:500;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px}summary::-webkit-details-marker{display:none}summary::after{content:"+";font:400 24px/1 Geist,sans-serif;color:var(--ac)}details[open] summary::after{content:"\2212"}details p{color:var(--soft);padding-top:10px;max-width:62ch}
 .last{padding-top:0}
-.end>.w{display:grid;grid-template-columns:minmax(0,1.6fr) auto;gap:28px 48px;align-items:center;padding-block:clamp(48px,6vw,96px)}.end .btn{background:#fff4ea;color:#17100e;border-color:#fff4ea;min-height:58px;padding:0 28px;font-size:18px}.end .btn:hover{background:var(--ac);border-color:var(--ac)}.end .act{margin:0}.end .btn.o{background:none;color:#fff4ea;border-color:#6b554b}
+.end>.w{display:grid;--x:0;grid-template-columns:minmax(0,1.6fr) auto;gap:28px 48px;align-items:center;padding-block:clamp(34px,4vw,56px)}.end .btn{background:#fff4ea;color:#17100e;border-color:#fff4ea;min-height:58px;padding:0 28px;font-size:18px}.end .btn:hover{background:var(--ac);border-color:var(--ac)}.end .act{margin:0}.end .btn.o{background:none;color:#fff4ea;border-color:#6b554b}
 footer{border-top:1px solid var(--line)}footer .w{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;padding-block:22px;font-size:15px;color:var(--soft)}
 @media(max-width:820px){.ab,.end>.w{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.rows>div{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="sec" id="chi"><div class="w ab"><div><h2 data-k="titolo_chi">Prima capisco, poi costruisco</h2><div class="p"><p data-k="chi_1">Sono Fanny Evola, vivo in Sicilia e studio ingegneria informatica. Ogni giorno mi occupo di portare le aziende al digitale.</p><p data-k="chi_2">Per questo parto dai problemi concreti: dove si perde tempo, che cosa chiedono i clienti, chi dovrà usare lo strumento.</p></div></div>
+<style>
+.st{background:var(--pan);border-block:1px solid var(--line)}
+.st ol{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));counter-reset:s}
+.st li{counter-increment:s;border-top:2px solid var(--fg);padding:20px 22px 0 0;position:relative}.st li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 4px var(--pan)}
+.st h3{margin-bottom:8px}.st em{font-style:normal;display:block;margin-top:12px;font-size:15px;font-weight:500}
+@media(max-width:980px){.st ol{grid-template-columns:minmax(0,1fr)}.st li{border-top:0;border-left:2px solid var(--fg);padding:0 0 28px 26px}.st li:last-child{padding-bottom:0}.st li::before{top:7px;left:-7px}}
+</style>
+<div id="p-chi" hidden>
+<section class="sec" id="chi-sono"><div class="w ab"><div><h2 tabindex="-1" id="t-chi" style="outline:0" data-k="titolo_chi">Prima capisco, poi costruisco</h2><div class="p"><p data-k="chi_1">Sono Fanny Evola, vivo in Sicilia e studio ingegneria informatica. Ogni giorno mi occupo di portare le aziende al digitale.</p><p data-k="chi_2">Per questo parto dai problemi concreti: dove si perde tempo, che cosa chiedono i clienti, chi dovrà usare lo strumento.</p></div></div>
 <div><h3 style="margin-bottom:16px">Non solo siti</h3><dl class="rows" id="altri"><div><dt>Gestionale su misura</dt><dd>Personale, costi per cantiere e fatture in un posto solo.</dd></div><div><dt>App presenze</dt><dd>Entrate e uscite della squadra dal telefono, con esportazione in Excel.</dd></div><div><dt>Palestre d'esame</dt><dd>Quiz ed esercizi guidati di Java, algoritmi, fisica e biologia.</dd></div><div><dt>SmartCasa</dt><dd>Agenda, spesa e faccende condivise da chi vive insieme.</dd></div></dl></div></div></section>
-<section class="sec last"><div class="w ab"><h2>Domande frequenti</h2><div id="faq"><details open><summary>Potrò modificare il sito in autonomia?</summary><p>Sì. Dal link "Area riservata" cambi testi, foto e orari senza toccare il codice. Se preferisci, ci penso io.</p></details><details><summary>Quanto costa?</summary><p>Dipende dalla versione, dalle pagine e dalle funzioni. Dopo le tue risposte ti preparo un preventivo su misura, senza canoni mensili.</p></details><details><summary>Dominio e hosting sono compresi?</summary><p>Il dominio del primo anno è incluso. L'hosting di solito lo acquisti tu, così resta intestato a te: ti dico quale serve e lo colleghiamo insieme.</p></details><details><summary>Ho già un sito. Si può rifare?</summary><p>Sì. Si può cambiare la grafica conservando il dominio e, se c'è, il negozio online.</p></details></div></div></section>
+<section class="sec st"><div class="w"><div class="hd"><h2>Dal primo messaggio al sito online</h2><p class="soft">A ogni passo sai che cosa ricevi e che cosa serve da te.</p></div>
+<ol><li><h3>Ascolto</h3><p class="soft">Partiamo dalle tue risposte e da come lavori oggi.</p><em>Ricevi: un preventivo chiaro</em></li><li><h3>Struttura</h3><p class="soft">Decidiamo pagine, percorsi e funzioni.</p><em>Ricevi: lo schema definitivo</em></li><li><h3>Grafica</h3><p class="soft">Colori, caratteri e immagini prendono forma.</p><em>Ricevi: la proposta visiva</em></li><li><h3>Sviluppo</h3><p class="soft">Costruisco il sito e lo provi dal telefono.</p><em>Ricevi: un'anteprima navigabile</em></li><li><h3>Online</h3><p class="soft">Collego il dominio e ti mostro come aggiornarlo.</p><em>Ricevi: sito e area riservata</em></li></ol></div></section>
+
+<section class="sec"><div class="w ab"><h2>Domande frequenti</h2><div id="faq"><details open><summary>Potrò modificare il sito in autonomia?</summary><p>Sì. Dal link "Area riservata" cambi testi, foto e orari senza toccare il codice. Se preferisci, ci penso io.</p></details><details><summary>Quanto costa?</summary><p>Dipende dalla versione, dalle pagine e dalle funzioni. Dopo le tue risposte ti preparo un preventivo su misura, senza canoni mensili.</p></details><details><summary>Dominio e hosting sono compresi?</summary><p>Il dominio del primo anno è incluso. L'hosting di solito lo acquisti tu, così resta intestato a te: ti dico quale serve e lo colleghiamo insieme.</p></details><details><summary>Ho già un sito. Si può rifare?</summary><p>Sì. Si può cambiare la grafica conservando il dominio e, se c'è, il negozio online.</p></details></div></div></section>
+</div>
 <section class="dark end"><div class="w"><h2>Raccontami che cosa ti serve</h2><div class="act"><button class="btn" id="again" type="button">Rispondi alle domande</button><a class="btn o" id="wh2" href="https://wa.me/393755599279" target="_blank" rel="noopener">Scrivimi subito</a></div></div>
 <footer><div class="w"><span>© <span id="yr">2026</span> Fanny Evola</span><span id="fc"></span><a id="area" href="https://app.pagescms.org" rel="nofollow">Area riservata</a></div></footer></section>
 </main>
@@ -206,11 +197,11 @@ const draw=(an=true)=>{let t=T[A.tipo]||T['Sito vetrina'];const v=versione();if(
    E+=linea(`M${px(sx)} ${px(sm)}C${px(sx+dx)} ${px(sm)} ${px(x-dx)} ${px(m)} ${px(x)} ${px(m)}`,j+1,de-3.6);N+=nodo(px(x),px(y),px(nw),p[1],p[0],j+1,de-3.6,an)});
   const fx=hx+hw/2;t.f.forEach((f,j)=>{const w=Math.max(112,f.length*8.4+34),y=hm+hw*.3125+76+j*50;E+=j?'':`<path d="M${px(fx)} ${px(hyy+hw*.625+32)}V${px(y+100)}" class="eg" stroke-dasharray="3 6"/>`;N+=chip(fx-w/2,y,w,f,j+1)});
   have.slice(0,4).forEach((f,j)=>{const w=f.length*8.4+34,y=hyy-60-j*48;N+=chip(fx-w/2,y,w,f,j+2,1)});
- }else{const a=$('areaN'),W=S.width,g=14,nw=(W-g)/2,hw=Math.min(W*.62,260),nh=nw*.625,mid=W/2;const cy=c.bottom-S.top+4;let y0=$('areaN').getBoundingClientRect().top-S.top;
+ }else{const a=$('areaN'),W=S.width,g=12,nw=(W-2*g)/3,hw=Math.min(W*.46,200),nh=nw*.625,mid=W/2;const cy=c.bottom-S.top+4;let y0=$('areaN').getBoundingClientRect().top-S.top;
   if(have.length){let x=0,y=y0;const R=[[]];have.forEach(f=>{const w=f.length*8+30;if(x+w>W){R.push([]);x=0}R.at(-1).push([f,w]);x+=w+8});R.forEach((r,i)=>{let q=(W-r.reduce((s,v)=>s+v[1]+8,-8))/2;r.forEach(([f,w],j)=>{N+=chip(q,y+i*46,w,f,i+j+2,1);q+=w+8})});y0+=R.length*46+18}
   const hb=y0+hw*.625+30;E+=linea(`M${mid} ${px(cy)}V${px(y0)}`,0,0);N+=nodo(px(mid-hw/2),px(y0),px(hw),t.r[1],home,0,0,an);
-  const top=hb+48,row=nh+66;t.p.forEach((p,j)=>{const x=j%2*(nw+g),y=top+Math.floor(j/2)*row,m=x+nw/2,sy=j<2?hb:y-row+nh+28,sx=j<2?mid:m,de=j<2?.9:1.9+j*.2;E+=linea(`M${px(sx)} ${px(sy)}C${px(sx)} ${px(sy+(y-sy)*.7)} ${px(m)} ${px(y-(y-sy)*.7)} ${px(m)} ${px(y)}`,j+1,de-3.6);N+=nodo(px(x),px(y),px(nw),p[1],p[0],j+1,de-3.6,an)});
-  const n2=t.f.length>3||t.f.length===2?2:3,w=(W-8*(n2-1))/n2,fy=top+Math.ceil(t.p.length/2)*row-8;t.f.forEach((f,j)=>N+=chip(j%n2*(w+8),fy+Math.floor(j/n2)*46,w,f,j+1));a.style.height=fy+Math.ceil(t.f.length/n2)*46-2-($('areaN').getBoundingClientRect().top-S.top)+'px'}
+  const top=hb+34,row=nh+54;t.p.forEach((p,j)=>{const x=j%3*(nw+g),y=top+Math.floor(j/3)*row,m=x+nw/2,sy=j<3?hb:y-row+nh+27,sx=j<3?mid:m,de=j<3?.9+j*.2:1.9+j*.2;E+=linea(`M${px(sx)} ${px(sy)}C${px(sx)} ${px(sy+(y-sy)*.7)} ${px(m)} ${px(y-(y-sy)*.7)} ${px(m)} ${px(y)}`,j+1,de-3.6);N+=nodo(px(x),px(y),px(nw),p[1],p[0],j+1,de-3.6,an)});
+  const n2=t.f.length>3||t.f.length===2?2:3,w=(W-8*(n2-1))/n2,fy=top+Math.ceil(t.p.length/3)*row-8;t.f.forEach((f,j)=>N+=chip(j%n2*(w+8),fy+Math.floor(j/n2)*46,w,f,j+1));a.style.height=fy+Math.ceil(t.f.length/n2)*46-2-($('areaN').getBoundingClientRect().top-S.top)+'px'}
  if(largo)$('areaN').style.height='';
  $('gr').innerHTML=E+N};
 /* ---------- domande ---------- */
@@ -235,12 +226,12 @@ $('card').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)
 $('card').addEventListener('input',e=>{if(e.target.id in{nome:1,set:1}){A[e.target.id]=e.target.value.trim();if(e.target.id==='nome')draw(false)}});
 $('card').addEventListener('submit',e=>{e.preventDefault();A.att=1;vai()});
 show(0,false);draw();
-let lw=0,lh=0;const ro=new ResizeObserver(()=>{const w=$('stage').clientWidth,k=$('card').offsetHeight;if(w!==lw||k!==lh){lw=w;lh=k;draw(false)}});ro.observe($('stage'));ro.observe($('card'));document.fonts?.ready.then(()=>draw(false));
+let lw=0,lh=0;const ro=new ResizeObserver(()=>{const w=$('stage').clientWidth,k=$('card').offsetHeight;if(w&&(w!==lw||k!==lh)){lw=w;lh=k;draw(false)}});ro.observe($('stage'));ro.observe($('card'));document.fonts?.ready.then(()=>draw(false));
 if(matchMedia('(hover:hover)').matches){let q=0;$('inizio').addEventListener('pointermove',e=>{if(q)return;q=requestAnimationFrame(()=>{q=0;const r=$('inizio').getBoundingClientRect();$('spot').style.setProperty('--sx',e.clientX-r.left+'px');$('spot').style.setProperty('--sy',e.clientY-r.top+'px')})})}
-const su=()=>{$('inizio').scrollIntoView()};$('again').onclick=()=>{su();show(next(),false)};
-/* ---------- servizi ---------- */
-$('srv').innerHTML=Object.entries(T).map(([k,t],j)=>`<article style="--z:${ST.base.c[j%4]}"><svg viewBox="-12 -14 364 128" aria-hidden="true" style="--n:var(--z)"><path d="M160 50h20" class="eg"/>${wf(t.r[1])}<g transform="translate(180 0)">${wf(t.i==='home'||t.i==='cruscotto'?t.p[2][1]:t.i)}</g></svg><h3>${k}</h3><ul>${t.l.map(x=>`<li>${x}</li>`).join('')}</ul><button type="button" data-t="${k}">Parti da qui</button></article>`).join('')+'<article class="cta"><h3>Hai in mente altro? Raccontamelo.</h3><button class="btn" type="button" data-t="Non lo so ancora">Capiamolo insieme</button></article>';
-$('srv').onclick=e=>{const t=e.target.closest('[data-t]');if(t){A.tipo=t.dataset.t;su();show(next(),false);draw()}};
+/* ---------- due viste: home e chi sono ---------- */
+const vista=()=>{const c=location.hash==='#chi',era=!$('p-chi').hidden;$('p-chi').hidden=!c;$('p-home').hidden=c;if(c){scrollTo({top:0,behavior:'instant'});$('t-chi').focus({preventScroll:true})}else if(era){draw(false);const d=location.hash&&document.getElementById(location.hash.slice(1));d?d.scrollIntoView({behavior:'instant'}):scrollTo({top:0,behavior:'instant'})}};
+addEventListener('hashchange',vista);vista();
+const su=()=>{if(!$('p-chi').hidden){history.replaceState(null,'','#inizio');vista()}$('inizio').scrollIntoView()};$('again').onclick=()=>{su();show(next(),false)};
 /* ---------- versioni ---------- */
 const VER=[{"nome": "Standard", "testo": "Per presentarti bene e farti contattare.", "voci": ["4 pagine", "Grafica su misura", "Contatti, orari e mappa"]}, {"nome": "Advanced", "testo": "Per raccontare tutto quello che fai.", "voci": ["7 pagine", "Moodboard: lo stile si sceglie insieme", "Grafica su misura", "Contatti, orari e mappa"]}, {"nome": "Premium", "testo": "Per un sito che lavora insieme a te.", "voci": ["Progetto personalizzato", "Prenotazioni e blog", "Più lingue e audio", "Strumenti interattivi"]}];
 const mini=n=>{const P=n===0?[0,1,2,3]:[0,1,2,3,4,5,6],w=74,X=j=>4+j%4*(w+18),Y=j=>j>3?88:18,I=['home','testo','griglia','mappa','galleria','elenco','modulo'];
@@ -255,7 +246,7 @@ $('ver').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;const j=+
 /* ---------- lavori ---------- */
 const LAVORI=[{"nome": "MiMesia", "descrizione": "Lo studio di una psicologa a Cinisi. Prima ancora di leggere, il sito invita a fermarsi e respirare.", "link": "https://ewfevola.github.io/mimesia2/", "dettagli": [{"voce": "Settore", "valore": "Psicologia e psicoterapia"}, {"voce": "Menu", "valore": "10 sezioni"}, {"voce": "Funzione", "valore": "Cerchio del respiro con musica"}, {"voce": "In più", "valore": "Promemoria nel calendario, laboratori, diario"}, {"voce": "Contenuti", "valore": "Modificabili dallo studio"}], "schermata": "img/mimesia.webp", "schermata_telefono": "img/mimesia-telefono.webp"}, {"nome": "Orlando Autoscuole", "descrizione": "Una famiglia di istruttori con due sedi, Terrasini e Capaci. Chi arriva può mettersi subito alla prova.", "link": "https://fevolaweb.github.io/autoscuoleorlando/", "dettagli": [{"voce": "Settore", "valore": "Autoscuola"}, {"voce": "Menu", "valore": "5 sezioni"}, {"voce": "Funzione", "valore": "Simulatore dell'esame di teoria"}, {"voce": "In più", "valore": "Patenti, aule, sedi e orari"}, {"voce": "Contenuti", "valore": "Modificabili dai titolari"}], "schermata": "img/orlando.webp", "schermata_telefono": "img/orlando-telefono.webp"}];
 const ok=u=>/^https?:\/\//.test(u||''),img=u=>h(String(u||'').replace(/^\//,''));
-const jobs=l=>{$('jobs').innerHTML=l.map(p=>`<article class="pj"><div><h3>${h(p.nome)}</h3><p class="soft">${h(p.descrizione)}</p><dl>${(p.dettagli||[]).map(d=>`<div><dt>${h(d.voce)}</dt><dd>${h(d.valore)}</dd></div>`).join('')}</dl>${ok(p.link)?`<a class="btn" href="${h(p.link)}" target="_blank" rel="noopener">Apri il sito</a>`:''}</div>${p.schermata?`<div class="dev"><div class="br"><p><i></i><i></i><i></i><span>${h((p.link||'').replace(/^https?:\/\//,'').replace(/\/$/,''))}</span></p><div class="vw"><img src="${img(p.schermata)}" alt="Il sito ${h(p.nome)} su computer" loading="lazy"></div></div>${p.schermata_telefono?`<div class="ph"><img src="${img(p.schermata_telefono)}" alt="Il sito ${h(p.nome)} su telefono" loading="lazy"></div>`:''}</div>`:''}</article>`).join('')};
+const jobs=l=>{$('jobs').innerHTML=l.map(p=>`<article class="pj">${p.schermata?`<div class="sh"><img src="${img(p.schermata)}" alt="Il sito ${h(p.nome)} su computer" loading="lazy">${p.schermata_telefono?`<div class="ph"><img src="${img(p.schermata_telefono)}" alt="Il sito ${h(p.nome)} su telefono" loading="lazy"></div>`:''}</div>`:''}<div class="tx"><h3>${h(p.nome)}</h3><p class="soft">${h(p.descrizione)}</p>${ok(p.link)?`<a class="btn" href="${h(p.link)}" target="_blank" rel="noopener">Apri il sito</a>`:''}</div></article>`).join('')};
 jobs(LAVORI);
 /* ---------- contenuti dall'area riservata: se manca un file restano quelli scritti qui ---------- */
 const load=(n,f)=>fetch(`content/${n}.json`,{cache:'no-cache'}).then(x=>x.ok?x.json():null).then(d=>d&&f(d)).catch(()=>{});
